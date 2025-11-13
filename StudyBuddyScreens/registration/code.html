@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create Your Account</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+    </style>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec6d",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#102218",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex min-h-screen w-full flex-col items-center bg-background-light dark:bg-background-dark text-slate-800 dark:text-white">
+<div class="w-full max-w-md px-4 py-8">
+<!-- Header -->
+<div class="flex flex-col items-center text-center mb-6">
+<span class="material-symbols-outlined text-primary text-5xl mb-2">school</span>
+<h1 class="text-3xl font-bold tracking-tight">Create Your Account</h1>
+<p class="text-slate-600 dark:text-slate-400 mt-1">Join the community and start learning together!</p>
+</div>
+<!-- Segmented Control -->
+<div class="flex w-full mb-6">
+<div class="flex h-12 flex-1 items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-900 has-[:checked]:shadow-sm has-[:checked]:text-slate-900 dark:has-[:checked]:text-white text-slate-500 dark:text-slate-400 text-sm font-medium">
+<span class="truncate">Sign up with Phone</span>
+<input checked="" class="invisible w-0" name="signup-method" type="radio" value="Phone"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-900 has-[:checked]:shadow-sm has-[:checked]:text-slate-900 dark:has-[:checked]:text-white text-slate-500 dark:text-slate-400 text-sm font-medium">
+<span class="truncate">Sign up with Email</span>
+<input class="invisible w-0" name="signup-method" type="radio" value="Email"/>
+</label>
+</div>
+</div>
+<!-- Form Fields -->
+<div class="flex flex-col gap-4">
+<!-- Full Name -->
+<label class="flex flex-col">
+<p class="text-sm font-medium pb-2">Full Name</p>
+<input class="form-input flex w-full resize-none overflow-hidden rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800/50 focus:border-primary/50 dark:focus:border-primary/50 focus:ring-2 focus:ring-primary/20 h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 p-4 text-base font-normal" placeholder="Enter your full name" value=""/>
+</label>
+<!-- Phone Number -->
+<label class="flex flex-col">
+<p class="text-sm font-medium pb-2">Phone Number</p>
+<div class="relative flex items-center">
+<span class="absolute left-4 text-slate-500 dark:text-slate-400">+256</span>
+<input class="form-input flex w-full resize-none overflow-hidden rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800/50 focus:border-primary/50 dark:focus:border-primary/50 focus:ring-2 focus:ring-primary/20 h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 pl-16 pr-4 text-base font-normal" placeholder="700 123 456" type="tel" value=""/>
+</div>
+</label>
+<!-- Email Address (Example, hidden by default) -->
+<!-- <label class="flex flex-col">
+                    <p class="text-sm font-medium pb-2">Email Address</p>
+                    <input class="form-input flex w-full resize-none overflow-hidden rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800/50 focus:border-primary/50 dark:focus:border-primary/50 focus:ring-2 focus:ring-primary/20 h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 p-4 text-base font-normal" placeholder="you@example.com" type="email" value="">
+                </label> -->
+<!-- Create Password -->
+<label class="flex flex-col">
+<p class="text-sm font-medium pb-2">Create Password</p>
+<div class="relative">
+<input class="form-input flex w-full resize-none overflow-hidden rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800/50 focus:border-primary/50 dark:focus:border-primary/50 focus:ring-2 focus:ring-primary/20 h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 p-4 pr-12 text-base font-normal" placeholder="Enter your password" type="password" value=""/>
+<button class="absolute inset-y-0 right-0 flex items-center pr-4 text-slate-500 dark:text-slate-400 hover:text-primary">
+<span class="material-symbols-outlined text-xl">visibility_off</span>
+</button>
+</div>
+<p class="text-xs text-slate-500 dark:text-slate-400 pt-2">Must be at least 8 characters.</p>
+</label>
+<!-- Password Strength Indicator -->
+<div class="flex gap-2 h-1.5 mt-1">
+<div class="flex-1 rounded-full bg-red-500"></div>
+<div class="flex-1 rounded-full bg-slate-200 dark:bg-slate-700"></div>
+<div class="flex-1 rounded-full bg-slate-200 dark:bg-slate-700"></div>
+</div>
+<!-- Confirm Password -->
+<label class="flex flex-col mt-2">
+<p class="text-sm font-medium pb-2">Confirm Password</p>
+<input class="form-input flex w-full resize-none overflow-hidden rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800/50 focus:border-primary/50 dark:focus:border-primary/50 focus:ring-2 focus:ring-primary/20 h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 p-4 text-base font-normal" placeholder="Confirm your password" type="password" value=""/>
+</label>
+<!-- Terms and Conditions -->
+<div class="flex items-start gap-3 mt-4">
+<input class="form-checkbox mt-1 h-5 w-5 rounded border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800/50 text-primary focus:ring-primary/50" id="terms-checkbox" type="checkbox"/>
+<label class="text-sm text-slate-600 dark:text-slate-400" for="terms-checkbox">
+                        I agree to the <a class="font-semibold text-primary/80 hover:text-primary" href="#">Terms and Conditions</a> and <a class="font-semibold text-primary/80 hover:text-primary" href="#">Privacy Policy</a>.
+                    </label>
+</div>
+</div>
+<!-- CTA Button -->
+<div class="mt-8">
+<button class="flex h-14 w-full items-center justify-center rounded-xl bg-primary text-slate-900 text-base font-bold shadow-lg shadow-primary/20 transition-transform duration-200 ease-in-out hover:scale-[1.02]">
+                    Create Account
+                </button>
+</div>
+<!-- Footer Link -->
+<div class="mt-8 text-center">
+<p class="text-sm text-slate-600 dark:text-slate-400">
+                    Already have an account? 
+                    <a class="font-bold text-primary/90 hover:text-primary" href="#">Log In</a>
+</p>
+</div>
+</div>
+</div>
+</body></html>

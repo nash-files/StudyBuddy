@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reports &amp; Progress</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#39E079", secondary: "#50E3C2", attention: "#F5A623", "background-light": "#f6f8f7", "background-dark": "#122017", "card-light": "#FFFFFF", "card-dark": "#161B22", "border-light": "#E1E4E8", "border-dark": "#30363D", "text-light": "#24292E", "text-dark": "#C9D1D9", "text-muted-light": "#586069", "text-muted-dark": "#8B949E"}, fontFamily: {display: "Lexend"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}}}};</script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm border-b border-border-light dark:border-border-dark">
+<button class="flex size-10 items-center justify-center rounded-full text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined">
+                    menu
+                </span>
+</button>
+<h1 class="text-lg font-bold text-text-light dark:text-text-dark">Reports &amp; Progress</h1>
+<div class="flex size-10 items-center justify-end">
+<img class="h-8 w-8 rounded-full object-cover" data-alt="User profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPdnvHiBXcrnBA9o4USG-bxijCfNYEgna_RdBmClhSy7coLIzSl2INXEp7vLFEURIgxze0kJan3zRnPA4zKBH6fNPe5t5XZwbVxbvIfLqPLVoKP_sxk38X9WflZgQuOZBeBqa9Br7iaTDs9xbvYRU-CB6dvtcT9yTJ7st2ipi25nagyguMc5oxTnLv7SNvl_aXNQZDGXhxYJvOqlUstBMOV-fsu_NhT_cIrtYduNqZfthPu6z6_5hUFHg1pfmnHX5Cdt3z2GVv0pc"/>
+</div>
+</header>
+<main class="flex flex-col gap-4 p-4 pb-24">
+<!-- Segmented Buttons: View Toggle -->
+<div class="flex w-full">
+<div class="flex h-12 flex-1 items-center justify-center rounded-lg bg-gray-200 dark:bg-card-dark p-1.5 shadow-inner">
+<label class="flex h-full flex-1 cursor-pointer items-center justify-center overflow-hidden rounded-md px-2 text-sm font-medium leading-normal text-text-muted-light dark:text-text-muted-dark has-[:checked]:bg-card-light has-[:checked]:dark:bg-background-dark has-[:checked]:text-primary has-[:checked]:shadow-sm">
+<span class="truncate">My Child</span>
+<input checked="" class="invisible w-0" name="view-toggle" type="radio" value="My Child"/>
+</label>
+<label class="flex h-full flex-1 cursor-pointer items-center justify-center overflow-hidden rounded-md px-2 text-sm font-medium leading-normal text-text-muted-light dark:text-text-muted-dark has-[:checked]:bg-card-light has-[:checked]:dark:bg-background-dark has-[:checked]:text-primary has-[:checked]:shadow-sm">
+<span class="truncate">My Class</span>
+<input class="invisible w-0" name="view-toggle" type="radio" value="My Class"/>
+</label>
+</div>
+</div>
+<!-- Chips: Filter Bar -->
+<div class="flex gap-2 overflow-x-auto pb-2 -mx-4 px-4">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-primary/20 pl-4 pr-3 text-primary">
+<span class="material-symbols-outlined text-base">
+                        calendar_today
+                    </span>
+<p class="text-sm font-medium">Last 30 Days</p>
+<span class="material-symbols-outlined text-lg">
+                        arrow_drop_down
+                    </span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-4 pr-3 text-text-light dark:text-text-dark border border-border-light dark:border-border-dark">
+<span class="material-symbols-outlined text-base">
+                        book
+                    </span>
+<p class="text-sm font-medium">All Subjects</p>
+<span class="material-symbols-outlined text-lg">
+                        arrow_drop_down
+                    </span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-4 pr-3 text-text-light dark:text-text-dark border border-border-light dark:border-border-dark">
+<span class="material-symbols-outlined text-base">
+                        sell
+                    </span>
+<p class="text-sm font-medium">All Topics</p>
+<span class="material-symbols-outlined text-lg">
+                        arrow_drop_down
+                    </span>
+</button>
+</div>
+<!-- Stats Cards -->
+<div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+<div class="flex flex-col gap-1.5 rounded-xl bg-card-light dark:bg-card-dark p-4 border border-border-light dark:border-border-dark">
+<p class="text-sm font-medium text-text-muted-light dark:text-text-muted-dark">Overall Progress</p>
+<p class="text-2xl font-bold leading-tight text-text-light dark:text-text-dark">78%</p>
+<p class="text-sm font-medium text-secondary">+5%</p>
+</div>
+<div class="flex flex-col gap-1.5 rounded-xl bg-card-light dark:bg-card-dark p-4 border border-border-light dark:border-border-dark">
+<p class="text-sm font-medium text-text-muted-light dark:text-text-muted-dark">Time Spent</p>
+<p class="text-2xl font-bold leading-tight text-text-light dark:text-text-dark">12h 45m</p>
+<p class="text-sm font-medium text-secondary">+2h</p>
+</div>
+<div class="flex flex-col col-span-1 sm:col-span-2 gap-1.5 rounded-xl bg-card-light dark:bg-card-dark p-4 border border-border-light dark:border-border-dark">
+<p class="text-sm font-medium text-text-muted-light dark:text-text-muted-dark">Recent Score</p>
+<p class="text-2xl font-bold leading-tight text-text-light dark:text-text-dark">85%</p>
+<p class="text-sm font-medium text-attention">-2%</p>
+</div>
+</div>
+<!-- Chart -->
+<div class="flex min-w-72 flex-1 flex-col gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4">
+<div class="flex flex-col">
+<p class="text-base font-semibold leading-normal text-text-light dark:text-text-dark">Subject Mastery</p>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">Average score across all subjects</p>
+</div>
+<div class="grid h-48 grid-flow-col gap-4 grid-rows-[1fr_auto] items-end justify-items-center">
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full flex h-full items-end">
+<div class="w-full rounded-t-md bg-primary/20 dark:bg-primary/30" style="height: 85%;">
+<div class="w-full rounded-t-md bg-primary" style="height: 100%;"></div>
+</div>
+</div>
+<p class="text-xs font-medium text-text-muted-light dark:text-text-muted-dark">Math</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full flex h-full items-end">
+<div class="w-full rounded-t-md bg-primary/20 dark:bg-primary/30" style="height: 60%;">
+<div class="w-full rounded-t-md bg-primary" style="height: 100%;"></div>
+</div>
+</div>
+<p class="text-xs font-medium text-text-muted-light dark:text-text-muted-dark">Science</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full flex h-full items-end">
+<div class="w-full rounded-t-md bg-primary/20 dark:bg-primary/30" style="height: 92%;">
+<div class="w-full rounded-t-md bg-primary" style="height: 100%;"></div>
+</div>
+</div>
+<p class="text-xs font-medium text-text-muted-light dark:text-text-muted-dark">English</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full flex h-full items-end">
+<div class="w-full rounded-t-md bg-primary/20 dark:bg-primary/30" style="height: 75%;">
+<div class="w-full rounded-t-md bg-primary" style="height: 100%;"></div>
+</div>
+</div>
+<p class="text-xs font-medium text-text-muted-light dark:text-text-muted-dark">History</p>
+</div>
+</div>
+</div>
+<!-- Detailed List -->
+<div class="flex flex-col gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4">
+<h3 class="text-base font-semibold text-text-light dark:text-text-dark">Areas for Improvement</h3>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-4">
+<div class="flex size-12 items-center justify-center rounded-lg bg-attention/10 text-attention">
+<span class="material-symbols-outlined">
+                                calculate
+                            </span>
+</div>
+<div class="flex-1">
+<p class="font-medium text-text-light dark:text-text-dark">Algebra Basics</p>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">Low scores on recent quizzes</p>
+</div>
+<button class="text-text-muted-light dark:text-text-muted-dark">
+<span class="material-symbols-outlined">
+                                chevron_right
+                            </span>
+</button>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex size-12 items-center justify-center rounded-lg bg-attention/10 text-attention">
+<span class="material-symbols-outlined">
+                                science
+                            </span>
+</div>
+<div class="flex-1">
+<p class="font-medium text-text-light dark:text-text-dark">Chemical Reactions</p>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">Needs more practice</p>
+</div>
+<button class="text-text-muted-light dark:text-text-muted-dark">
+<span class="material-symbols-outlined">
+                                chevron_right
+                            </span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Buttons -->
+<div class="fixed bottom-0 left-0 right-0 z-10 flex justify-end gap-4 p-4 bg-gradient-to-t from-background-light dark:from-background-dark to-transparent">
+<button class="flex h-12 min-w-[48px] items-center justify-center gap-2 overflow-hidden rounded-full bg-card-light dark:bg-card-dark px-4 text-sm font-semibold text-text-light dark:text-text-dark shadow-lg border border-border-light dark:border-border-dark">
+<span class="material-symbols-outlined">
+                    share
+                </span>
+<span>Share</span>
+</button>
+<button class="flex h-12 min-w-[48px] items-center justify-center gap-2 overflow-hidden rounded-full bg-primary px-4 text-sm font-semibold text-white shadow-lg">
+<span class="material-symbols-outlined">
+                    summarize
+                </span>
+<span>Generate Report</span>
+</button>
+</div>
+</div>
+</body></html>

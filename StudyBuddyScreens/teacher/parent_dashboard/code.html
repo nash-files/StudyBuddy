@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Teacher Dashboard - Study Buddy Network</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#36e278",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#111714",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 justify-between backdrop-blur-sm">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-zinc-900 dark:text-white text-2xl">menu</span>
+</div>
+<h1 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Teacher Dashboard</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-zinc-900 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+</button>
+</div>
+</div>
+<!-- Segmented Buttons / Role Switcher -->
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-full bg-zinc-200 dark:bg-[#29382f] p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-zinc-900 has-[:checked]:shadow-md has-[:checked]:text-zinc-900 has-[:checked]:dark:text-white text-zinc-500 dark:text-[#9eb7a8] text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Teacher View</span>
+<input checked="" class="invisible w-0" name="role-switcher" type="radio" value="Teacher View"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-zinc-900 has-[:checked]:shadow-md has-[:checked]:text-zinc-900 has-[:checked]:dark:text-white text-zinc-500 dark:text-[#9eb7a8] text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Parent View</span>
+<input class="invisible w-0" name="role-switcher" type="radio" value="Parent View"/>
+</label>
+</div>
+</div>
+<!-- Stats Cards -->
+<div class="flex flex-wrap gap-4 p-4">
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-lg bg-zinc-100 dark:bg-[#29382f] p-4">
+<p class="text-zinc-600 dark:text-white text-sm font-medium leading-normal">Active Students</p>
+<p class="text-zinc-900 dark:text-white tracking-tight text-3xl font-bold leading-tight">48</p>
+<p class="text-green-500 dark:text-[#0bda43] text-sm font-medium leading-normal">+5%</p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-lg bg-zinc-100 dark:bg-[#29382f] p-4">
+<p class="text-zinc-600 dark:text-white text-sm font-medium leading-normal">Weekly Progress</p>
+<p class="text-zinc-900 dark:text-white tracking-tight text-3xl font-bold leading-tight">72%</p>
+<p class="text-green-500 dark:text-[#0bda43] text-sm font-medium leading-normal">+12%</p>
+</div>
+<div class="flex w-full flex-col gap-2 rounded-lg bg-zinc-100 dark:bg-[#29382f] p-4">
+<p class="text-zinc-600 dark:text-white text-sm font-medium leading-normal">Recent Earnings</p>
+<p class="text-zinc-900 dark:text-white tracking-tight text-3xl font-bold leading-tight">UGX 15,000</p>
+<p class="text-green-500 dark:text-[#0bda43] text-sm font-medium leading-normal">+ UGX 2,500</p>
+</div>
+</div>
+<!-- Call to Action Button -->
+<div class="px-4 pb-2">
+<button class="flex w-full h-12 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg bg-primary px-4 text-zinc-900 text-base font-bold leading-normal tracking-[0.015em] transition-colors hover:bg-primary/90">
+<span class="material-symbols-outlined">download</span>
+<span>Export Class Report</span>
+</button>
+</div>
+<!-- Section Header -->
+<h2 class="text-zinc-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Class Performance</h2>
+<!-- Charts -->
+<div class="flex flex-col gap-4 px-4 pb-6">
+<div class="flex w-full flex-col gap-2 rounded-lg border border-zinc-200 dark:border-[#3d5245] p-4">
+<p class="text-zinc-900 dark:text-white text-base font-medium leading-normal">Overall Score Trend</p>
+<div class="flex items-baseline gap-2">
+<p class="text-zinc-900 dark:text-white tracking-tight text-[32px] font-bold leading-tight truncate">82%</p>
+<div class="flex gap-1">
+<p class="text-green-500 dark:text-[#0bda43] text-sm font-medium leading-normal">+5.2%</p>
+<p class="text-zinc-500 dark:text-[#9eb7a8] text-sm font-normal leading-normal">vs last 30 days</p>
+</div>
+</div>
+<div class="grid min-h-[160px] grid-flow-col gap-4 grid-rows-[1fr_auto] items-end justify-items-center pt-4">
+<div class="bg-zinc-200 dark:bg-[#29382f] w-full rounded-t" style="height: 80%;"></div>
+<div class="bg-zinc-200 dark:bg-[#29382f] w-full rounded-t" style="height: 60%;"></div>
+<div class="bg-primary/70 w-full rounded-t" style="height: 90%;"></div>
+<div class="bg-zinc-200 dark:bg-[#29382f] w-full rounded-t" style="height: 75%;"></div>
+</div>
+<div class="grid grid-flow-col gap-4 justify-items-center">
+<p class="text-zinc-500 dark:text-[#9eb7a8] text-xs font-medium leading-normal">Week 1</p>
+<p class="text-zinc-500 dark:text-[#9eb7a8] text-xs font-medium leading-normal">Week 2</p>
+<p class="text-zinc-500 dark:text-[#9eb7a8] text-xs font-medium leading-normal">Week 3</p>
+<p class="text-zinc-500 dark:text-[#9eb7a8] text-xs font-medium leading-normal">This Week</p>
+</div>
+</div>
+<div class="flex w-full flex-col gap-4 rounded-lg border border-zinc-200 dark:border-[#3d5245] p-4">
+<p class="text-zinc-900 dark:text-white text-base font-medium leading-normal">Subject Engagement</p>
+<div class="flex flex-col gap-3 pt-2">
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between text-xs font-medium">
+<p class="text-zinc-900 dark:text-white">Mathematics</p><p class="text-zinc-500 dark:text-[#9eb7a8]">90%</p>
+</div>
+<div class="h-2 w-full rounded-full bg-zinc-200 dark:bg-[#29382f]"><div class="h-2 rounded-full bg-primary" style="width: 90%;"></div></div>
+</div>
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between text-xs font-medium">
+<p class="text-zinc-900 dark:text-white">Science</p><p class="text-zinc-500 dark:text-[#9eb7a8]">78%</p>
+</div>
+<div class="h-2 w-full rounded-full bg-zinc-200 dark:bg-[#29382f]"><div class="h-2 rounded-full bg-primary" style="width: 78%;"></div></div>
+</div>
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between text-xs font-medium">
+<p class="text-zinc-900 dark:text-white">English</p><p class="text-zinc-500 dark:text-[#9eb7a8]">62%</p>
+</div>
+<div class="h-2 w-full rounded-full bg-zinc-200 dark:bg-[#29382f]"><div class="h-2 rounded-full bg-primary" style="width: 62%;"></div></div>
+</div>
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between text-xs font-medium">
+<p class="text-zinc-900 dark:text-white">History</p><p class="text-zinc-500 dark:text-[#9eb7a8]">45%</p>
+</div>
+<div class="h-2 w-full rounded-full bg-zinc-200 dark:bg-[#29382f]"><div class="h-2 rounded-full bg-amber-500" style="width: 45%;"></div></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Student List Section -->
+<div class="flex flex-col gap-3 px-4 pb-20">
+<div class="flex items-center justify-between">
+<h2 class="text-zinc-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Student Progress</h2>
+<button class="text-primary text-sm font-bold">See All</button>
+</div>
+<!-- Student Item 1 -->
+<div class="flex items-center gap-4 rounded-lg bg-zinc-100 dark:bg-[#29382f] p-3">
+<img class="size-12 rounded-full object-cover" data-alt="Photo of a female student smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNhnO_AFNAatRnXFPHyVsKEB16bYilV7JTSJTa5Zud4HXt_STTN3fm-oQ__e7-nsNbMu2lyOP_AmnjNcOf61H93tiHw82UxUQLimy76RxZbI-8WB9cnmeUQLVVQbIGk92IxZf44xvcZbpMvV5ZDCR3M9jxbrC1gvButgCcPWwxYL_nzl8gqaLag_df64-eRvfgjgwz5dKfvcJ9XGvsVn_RMJRh77_cKEpMY8vRu36sikWycBBNsa8i5VVOACXhs1N--XagxFqib_o"/>
+<div class="flex-1">
+<p class="font-bold text-zinc-900 dark:text-white">Aisha Nakato</p>
+<p class="text-xs text-zinc-500 dark:text-zinc-400">Top Performer: Excelling in Science!</p>
+</div>
+<div class="flex flex-col items-end">
+<p class="font-bold text-zinc-900 dark:text-white">92%</p>
+<p class="text-xs text-green-500 dark:text-[#0bda43]">+8%</p>
+</div>
+</div>
+<!-- Student Item 2 -->
+<div class="flex items-center gap-4 rounded-lg bg-zinc-100 dark:bg-[#29382f] p-3">
+<img class="size-12 rounded-full object-cover" data-alt="Photo of a male student" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw38Ab4XvDTpzfuNDeVJB2vPtsyBT63FdVYgDSb62btLwor2wTbtIf_MedCDzaqU3Jhrq7vgcHaWp74nxP326LAtr8ge7n4DgkuS3iFwzU36D-9uPvNvsVAYodCwUr-Lp7WG0wEY_Nruqh7su01HwE4ETCegghNY5Ys-gD8LuPpvh9FA5Pq4f0Uz4WEcHQ-4u8NbV1NbYR_v7_m25ydg0mofpMJf_IO15r0wbVgiMYtpV3FwGNXKVbm2x0_8LVqjHMlVWzFpwrhqM"/>
+<div class="flex-1">
+<p class="font-bold text-zinc-900 dark:text-white">David Okello</p>
+<p class="text-xs text-zinc-500 dark:text-zinc-400">Completed 'Algebra Basics'</p>
+</div>
+<div class="flex flex-col items-end">
+<p class="font-bold text-zinc-900 dark:text-white">75%</p>
+<p class="text-xs text-green-500 dark:text-[#0bda43]">+2%</p>
+</div>
+</div>
+<!-- Student Item 3 -->
+<div class="flex items-center gap-4 rounded-lg bg-zinc-100 dark:bg-[#29382f] p-3">
+<img class="size-12 rounded-full object-cover" data-alt="Photo of a female student" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDJrxtHbYsI8iYS2Vxj5_-doaw8sjJVuBEgJkkyBFCNI71ki6-FwfjcMoWC0-7zifJeDC3spH7eLK9TPl1e8LMfriyJwWWDtvbRIeKDoyOeOrkpsDQPBZBiCIrsZfq_4Gcf1qNCXnnxcESohuLg6dlBVsjg616UHxjdn-0uHCQSXrfz9tc9h1ZxB9O4ClYHtq2_YGBBTlHSICpSEy06YOtaUN40R1fvJDxaaEKEU8wN6lCtaByTbTpycF9MkqrpcOqh9GcKh_6Ec4"/>
+<div class="flex-1">
+<p class="font-bold text-zinc-900 dark:text-white">Grace Nabwire</p>
+<p class="text-xs text-amber-500 dark:text-amber-400">Needs attention in History</p>
+</div>
+<div class="flex flex-col items-end">
+<p class="font-bold text-zinc-900 dark:text-white">58%</p>
+<p class="text-xs text-red-500 dark:text-[#fa5538]">-3%</p>
+</div>
+</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Management Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#36e278",
+              "background-light": "#f6f8f7",
+              "background-dark": "#112117",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center justify-between bg-background-light dark:bg-background-dark p-4 pb-2">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-gray-800 dark:text-white text-2xl">
+                    menu
+                </span>
+</div>
+<h2 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white">My Students</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex h-12 max-w-[480px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg bg-transparent text-gray-800 dark:text-white min-w-0 p-0">
+<span class="material-symbols-outlined text-2xl">
+                        add
+                    </span>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<label class="flex h-12 w-full min-w-40 flex-col">
+<div class="flex h-full w-full flex-1 items-stretch rounded-lg">
+<div class="flex items-center justify-center rounded-l-lg border-r-0 border-none bg-gray-200 dark:bg-gray-800/50 pl-4 text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-2xl">
+                            search
+                        </span>
+</div>
+<input class="form-input h-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg rounded-l-none border-l-0 border-none bg-gray-200 dark:bg-gray-800/50 px-4 pl-2 text-base font-normal leading-normal text-gray-900 dark:text-white placeholder:text-gray-500 dark:placeholder:text-gray-400 focus:border-none focus:outline-0 focus:ring-0" placeholder="Search by name or filter by class" value=""/>
+</div>
+</label>
+</div>
+<!-- Student List -->
+<div class="flex flex-col gap-2 px-4 pb-24">
+<!-- List Item 1 -->
+<div class="flex min-h-[72px] items-center justify-between gap-4 rounded-lg bg-white dark:bg-gray-900/50 p-3 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="Profile picture of Grace Nakato" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYNc8SmqeUFlKoWrlwj-t6kVFnARBtmh-WKN_AIzzs57u0MdfCknU9Qk3GZBuU6xz4S2plPu1FFILxPvItbqw9LpEIRgyrBLnJwlGxuapstbXdUH_dsWgxUGOw_AL1UwEDgsRBLZ4fz55zXyoqVYr0_gr0x5FByqDIuxzCAH9nzLTer9RbgGq8FBSZrgDxxQ00Bvgc2sFnEF3qJcU4Eddz14dl8l5s0GUAOO2nRjLHmUSexw-6G-98rlWmwD6R_lC3IwVhWgylTis");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal text-gray-900 dark:text-white line-clamp-1">Grace Nakato</p>
+<p class="text-sm font-normal leading-normal text-gray-600 dark:text-gray-400 line-clamp-2">Class: P5</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex items-center gap-3">
+<div class="w-[88px] overflow-hidden rounded-sm bg-gray-200 dark:bg-gray-700">
+<div class="h-1 rounded-full bg-primary" style="width: 85%;"></div>
+</div>
+<p class="text-sm font-medium leading-normal text-gray-900 dark:text-white">85%</p>
+</div>
+</div>
+</div>
+<!-- List Item 2 -->
+<div class="flex min-h-[72px] items-center justify-between gap-4 rounded-lg bg-white dark:bg-gray-900/50 p-3 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="Profile picture of David Okello" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCSj4-8n6vd7JwUoyGw7vPdGtOLudKWFKMxrsPV2A-5VTz7GnbXvveutIktgAFoGlGu4NvEfGKYKX2JoE35aBiRgkX5olQQlNRLS2-jOHKlAQFEIGL0PjtoSl50JTsis9nu0zbbBqHCy0IJeKTZ0vJc7geVxfo6wZtX5UjA9rhUixzzgw-MFVey8cwJh4d_XKdU8uXyTKocvdgAlY6e3GEFixpgRgb4V1jujWD7EuaMpFdOXk17XWIkjw9JcUEgHZ9sWFW-UeVs7_4");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal text-gray-900 dark:text-white line-clamp-1">David Okello</p>
+<p class="text-sm font-normal leading-normal text-gray-600 dark:text-gray-400 line-clamp-2">Class: S1</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex items-center gap-3">
+<div class="w-[88px] overflow-hidden rounded-sm bg-gray-200 dark:bg-gray-700">
+<div class="h-1 rounded-full bg-primary" style="width: 68%;"></div>
+</div>
+<p class="text-sm font-medium leading-normal text-gray-900 dark:text-white">68%</p>
+</div>
+</div>
+</div>
+<!-- List Item 3 -->
+<div class="flex min-h-[72px] items-center justify-between gap-4 rounded-lg bg-white dark:bg-gray-900/50 p-3 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="Profile picture of Aisha Nantale" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDhoaTTjagthkhtBu6rIWkgvbMUq_wd-F7qmoJ0ZHWU5IC5ngA2yJUhwOrV9foKYKiGmLDffIEPImwUY5gMqdKgqW6RjGNsdXYy3wmfBtjlnTYSdbK1KzwJ9BLxLrA3NyFjLH1qFKPUx2o2M4ombZLtqnCHA8D2LMdndlAy3vHgFXytKALEKsNlqwDcDIWrzkMU6Vym6oWhK4JaA4jY7ghNsvQMiiSlHRXUcENmkhproZZXATBLQ9PRo-kLUQ1X5ZprC8spmd6Gie0");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal text-gray-900 dark:text-white line-clamp-1">Aisha Nantale</p>
+<p class="text-sm font-normal leading-normal text-gray-600 dark:text-gray-400 line-clamp-2">Group: Science Club</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex items-center gap-3">
+<div class="w-[88px] overflow-hidden rounded-sm bg-gray-200 dark:bg-gray-700">
+<div class="h-1 rounded-full bg-primary" style="width: 96%;"></div>
+</div>
+<p class="text-sm font-medium leading-normal text-gray-900 dark:text-white">96%</p>
+</div>
+</div>
+</div>
+<!-- List Item 4 -->
+<div class="flex min-h-[72px] items-center justify-between gap-4 rounded-lg bg-white dark:bg-gray-900/50 p-3 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="Profile picture of Moses Lumu" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATB86p3NoU3_-DyjQakiBVF_Q9yVlXnQsgSdsr-Cjn61OkuPpSm2oftcPhleXHy8tzzGP_7gov74JwDdoTG8NU98MzK5TdVxQhhlRfrLL3TyTuw_9K0Hz8Yot_CkoxlAwHvubErQz614I0Yas1mqAfw1AQQkkRh8zJMbKNv409OWypWorgD4tY_XTNKWtVJsv-ENom_VK_m-5mbuHvdnLunhgdzFENBEiOztSuQ_hy1-mxXhaBJDSu56iMt9CVz3WG6eoIX5rbyDE");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal text-gray-900 dark:text-white line-clamp-1">Moses Lumu</p>
+<p class="text-sm font-normal leading-normal text-gray-600 dark:text-gray-400 line-clamp-2">Class: P5</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex items-center gap-3">
+<div class="w-[88px] overflow-hidden rounded-sm bg-gray-200 dark:bg-gray-700">
+<div class="h-1 rounded-full bg-primary" style="width: 72%;"></div>
+</div>
+<p class="text-sm font-medium leading-normal text-gray-900 dark:text-white">72%</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-10 border-t border-gray-200/80 bg-background-light/80 backdrop-blur-sm dark:border-gray-800/80 dark:bg-background-dark/80">
+<div class="grid h-16 grid-cols-4 items-center justify-items-center px-4">
+<div class="flex cursor-pointer flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined">school</span>
+<p class="text-xs font-medium">Students</p>
+</div>
+<div class="flex cursor-pointer flex-col items-center gap-1 text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined">bar_chart</span>
+<p class="text-xs">Reports</p>
+</div>
+<div class="flex cursor-pointer flex-col items-center gap-1 text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<p class="text-xs">Wallet</p>
+</div>
+<div class="flex cursor-pointer flex-col items-center gap-1 text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs">Profile</p>
+</div>
+</div>
+</div>
+</div>
+</body></html>

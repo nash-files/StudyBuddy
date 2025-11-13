@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Smart Matching Engine</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#39E079", "background-light": "#f6f8f7", "background-dark": "#122017", "primary-orange": "#F97316", "secondary-teal": "#14B8A6", "accent-green": "#22C55E"}, fontFamily: {display: "Lexend"}, borderRadius: {DEFAULT: "1rem", lg: "2rem", xl: "3rem", full: "9999px"}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm pt-4">
+<div class="flex items-center px-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-zinc-900 dark:text-white text-3xl">arrow_back</span>
+</div>
+<h2 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Your Weekly Matches</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-full h-12 bg-transparent text-zinc-900 dark:text-white min-w-0 p-0">
+<span class="material-symbols-outlined text-3xl">add_circle</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Body Text & Timer -->
+<div class="px-4 text-center">
+<p class="text-zinc-600 dark:text-zinc-400 text-base font-normal leading-normal pb-3 pt-1">New recommendations refresh weekly!</p>
+<div class="flex gap-2 sm:gap-4 py-2">
+<div class="flex grow basis-0 flex-col items-stretch gap-2">
+<div class="flex h-14 grow items-center justify-center rounded bg-zinc-200/50 dark:bg-white/10"><p class="text-zinc-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">6</p></div>
+<div class="flex items-center justify-center"><p class="text-zinc-500 dark:text-zinc-400 text-xs sm:text-sm font-normal leading-normal">Days</p></div>
+</div>
+<div class="flex grow basis-0 flex-col items-stretch gap-2">
+<div class="flex h-14 grow items-center justify-center rounded bg-zinc-200/50 dark:bg-white/10">
+<p class="text-zinc-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">12</p>
+</div>
+<div class="flex items-center justify-center"><p class="text-zinc-500 dark:text-zinc-400 text-xs sm:text-sm font-normal leading-normal">Hours</p></div>
+</div>
+<div class="flex grow basis-0 flex-col items-stretch gap-2">
+<div class="flex h-14 grow items-center justify-center rounded bg-zinc-200/50 dark:bg-white/10">
+<p class="text-zinc-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">45</p>
+</div>
+<div class="flex items-center justify-center"><p class="text-zinc-500 dark:text-zinc-400 text-xs sm:text-sm font-normal leading-normal">Mins</p></div>
+</div>
+<div class="flex grow basis-0 flex-col items-stretch gap-2">
+<div class="flex h-14 grow items-center justify-center rounded bg-zinc-200/50 dark:bg-white/10">
+<p class="text-zinc-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">30</p>
+</div>
+<div class="flex items-center justify-center"><p class="text-zinc-500 dark:text-zinc-400 text-xs sm:text-sm font-normal leading-normal">Secs</p></div>
+</div>
+</div>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-2 p-4 overflow-x-auto whitespace-nowrap">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-secondary-teal pl-4 pr-3">
+<p class="text-white text-sm font-medium leading-normal">Syllabus Match</p>
+<span class="material-symbols-outlined text-white text-base">expand_more</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-white/10 pl-4 pr-3">
+<p class="text-zinc-900 dark:text-white text-sm font-medium leading-normal">Proximity</p>
+<span class="material-symbols-outlined text-zinc-900 dark:text-white text-base">expand_more</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-white/10 pl-4 pr-3">
+<p class="text-zinc-900 dark:text-white text-sm font-medium leading-normal">Skills</p>
+<span class="material-symbols-outlined text-zinc-900 dark:text-white text-base">expand_more</span>
+</button>
+</div>
+<!-- Match Cards -->
+<div class="flex flex-col gap-4 px-4 pb-24">
+<!-- Card 1 -->
+<div class="flex flex-col gap-4 rounded-lg bg-white dark:bg-zinc-800/50 p-4 shadow-sm">
+<div class="flex items-start gap-4">
+<img class="size-16 rounded-full object-cover" data-alt="Profile picture of Kato David" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkTjws0YwUDis0MTidsR5c8kIETSSkQv4-RZT8iUQil1mRuGT9CiNHMRfRO11PXy0hN3VeEyK75uZYNwlvmPq81Hj_FY0GXirIkOx28H-9-O_mTnZx1FbUO2nEQi9gbZsIF-w1L1LDbUDOatkCoJ6czO8tmt1XtedryrxAhAGJTWQFMRoJoayClZn6J_FGdHUrr2vm5KuZD2S5jqZXqrOnC2ytyrvgdTRcz8Dgf2JCZ2dkg78GQPl32rGWMFWxI3imh4DEo-1A7UU"/>
+<div class="flex-1">
+<p class="text-accent-green text-sm font-medium leading-normal">95% Syllabus Match</p>
+<p class="text-zinc-900 dark:text-white text-lg font-bold leading-tight">Kato David</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal">Kampala, 2km away</p>
+</div>
+</div>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal">Strong in Biology, seeking help in Public Speaking.</p>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center rounded-full bg-secondary-teal/20 px-3 py-1 text-xs font-medium text-secondary-teal">Mathematics</span>
+<span class="inline-flex items-center rounded-full bg-secondary-teal/20 px-3 py-1 text-xs font-medium text-secondary-teal">Biology</span>
+<span class="inline-flex items-center rounded-full bg-secondary-teal/20 px-3 py-1 text-xs font-medium text-secondary-teal">Public Speaking</span>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<button class="flex flex-1 cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-4 bg-zinc-200 dark:bg-white/10 text-zinc-900 dark:text-white gap-2 text-sm font-medium leading-normal">
+<span class="truncate">View Profile</span>
+</button>
+<button class="flex flex-1 cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-4 bg-primary-orange text-white gap-2 text-sm font-medium leading-normal">
+<span class="truncate">Send Request</span>
+</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex flex-col gap-4 rounded-lg bg-white dark:bg-zinc-800/50 p-4 shadow-sm">
+<div class="flex items-start gap-4">
+<div class="flex size-16 items-center justify-center rounded-full bg-secondary-teal/20">
+<span class="material-symbols-outlined text-secondary-teal text-4xl">groups</span>
+</div>
+<div class="flex-1">
+<p class="text-accent-green text-sm font-medium leading-normal">88% Syllabus Match</p>
+<p class="text-zinc-900 dark:text-white text-lg font-bold leading-tight">Chem Wizards</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal">Makerere University, 5km</p>
+</div>
+</div>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal">A group focused on acing advanced chemistry. We meet twice a week.</p>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center rounded-full bg-secondary-teal/20 px-3 py-1 text-xs font-medium text-secondary-teal">Chemistry</span>
+<span class="inline-flex items-center rounded-full bg-secondary-teal/20 px-3 py-1 text-xs font-medium text-secondary-teal">Physics</span>
+<span class="inline-flex items-center rounded-full bg-secondary-teal/20 px-3 py-1 text-xs font-medium text-secondary-teal">Exam Prep</span>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<button class="flex flex-1 cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-4 bg-zinc-200 dark:bg-white/10 text-zinc-900 dark:text-white gap-2 text-sm font-medium leading-normal">
+<span class="truncate">View Group</span>
+</button>
+<button class="flex flex-1 cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-4 bg-primary-orange text-white gap-2 text-sm font-medium leading-normal">
+<span class="truncate">Join Group</span>
+</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex flex-col gap-4 rounded-lg bg-white dark:bg-zinc-800/50 p-4 shadow-sm">
+<div class="flex items-start gap-4">
+<img class="size-16 rounded-full object-cover" data-alt="Profile picture of Achen Sarah" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAatC7CHkSnbMV_fcWt__vgzrKZiFxO8nkWMlmUKyZ-AwPIiueyqErwxWWvN284NpQ9cy3v0ljdfayOWIvvtVvYwQuaftnGXwiPECV26Oc2oY0PRUamjpJ36n3RKwWE0nbpi6uImk5847BLE8qJMKYxoUKX3HGiShRPFgr5spbLtRpu6XjSEkXRsj0zOlv5fqRt5gIWwFu5MJYT1n3OzJ7-TrVIjc5_n_Umt-SaDRYvWDIIy_BHVggM2y8Ch2Dybi6iD-XYqbdRUoo"/>
+<div class="flex-1">
+<p class="text-accent-green text-sm font-medium leading-normal">82% Syllabus Match</p>
+<p class="text-zinc-900 dark:text-white text-lg font-bold leading-tight">Achen Sarah</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal">Ntinda, 8km away</p>
+</div>
+</div>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal">Looking for a partner to practice English literature debates.</p>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center rounded-full bg-secondary-teal/20 px-3 py-1 text-xs font-medium text-secondary-teal">Literature</span>
+<span class="inline-flex items-center rounded-full bg-secondary-teal/20 px-3 py-1 text-xs font-medium text-secondary-teal">History</span>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<button class="flex flex-1 cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-4 bg-zinc-200 dark:bg-white/10 text-zinc-900 dark:text-white gap-2 text-sm font-medium leading-normal">
+<span class="truncate">View Profile</span>
+</button>
+<button class="flex flex-1 cursor-pointer items-center justify-center overflow-hidden rounded-full h-11 px-4 bg-primary-orange text-white gap-2 text-sm font-medium leading-normal">
+<span class="truncate">Send Request</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Floating Action Button -->
+<div class="fixed bottom-6 right-6 z-20">
+<button class="flex h-14 w-14 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-secondary-teal text-white shadow-lg">
+<span class="material-symbols-outlined text-3xl">refresh</span>
+</button>
+</div>
+</div>
+</body></html>

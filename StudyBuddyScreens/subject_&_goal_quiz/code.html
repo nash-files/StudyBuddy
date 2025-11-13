@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Set Up Learning Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#13ec6d",
+              "background-light": "#f6f8f7",
+              "background-dark": "#102218",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Set Up Your Learning Profile</h2>
+</div>
+<!-- Page Indicators / Progress Bar -->
+<div class="px-4 py-3">
+<div class="flex w-full flex-row items-center justify-center gap-3">
+<div class="h-2 flex-1 rounded-full bg-primary"></div>
+<div class="h-2 flex-1 rounded-full bg-primary/20 dark:bg-slate-700"></div>
+<div class="h-2 flex-1 rounded-full bg-primary/20 dark:bg-slate-700"></div>
+</div>
+</div>
+<div class="flex flex-col flex-grow px-4 pb-32">
+<!-- Headline Text -->
+<h1 class="text-slate-900 dark:text-white tracking-light text-[28px] font-bold leading-tight text-left pb-1 pt-5">What subjects are you interested in?</h1>
+<!-- Body Text -->
+<p class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal pb-3 pt-1">Select all that apply. This helps us find the right study partners for you.</p>
+<!-- Chips -->
+<div class="flex gap-3 pt-3 flex-wrap">
+<div class="flex h-10 cursor-pointer shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-3 pr-4 ring-2 ring-primary">
+<span class="material-symbols-outlined text-background-dark" style="font-size: 20px;">check</span>
+<p class="text-background-dark text-sm font-medium leading-normal">Mathematics</p>
+</div>
+<div class="flex h-10 cursor-pointer shrink-0 items-center justify-center gap-x-2 rounded-full border border-slate-300 dark:border-slate-700 bg-background-light dark:bg-background-dark pl-3 pr-4">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400" style="font-size: 20px;">science</span>
+<p class="text-slate-800 dark:text-white text-sm font-medium leading-normal">Physics</p>
+</div>
+<div class="flex h-10 cursor-pointer shrink-0 items-center justify-center gap-x-2 rounded-full border border-slate-300 dark:border-slate-700 bg-background-light dark:bg-background-dark pl-3 pr-4">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400" style="font-size: 20px;">biotech</span>
+<p class="text-slate-800 dark:text-white text-sm font-medium leading-normal">Chemistry</p>
+</div>
+<div class="flex h-10 cursor-pointer shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-3 pr-4 ring-2 ring-primary">
+<span class="material-symbols-outlined text-background-dark" style="font-size: 20px;">check</span>
+<p class="text-background-dark text-sm font-medium leading-normal">Biology</p>
+</div>
+<div class="flex h-10 cursor-pointer shrink-0 items-center justify-center gap-x-2 rounded-full border border-slate-300 dark:border-slate-700 bg-background-light dark:bg-background-dark pl-3 pr-4">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400" style="font-size: 20px;">auto_stories</span>
+<p class="text-slate-800 dark:text-white text-sm font-medium leading-normal">Literature</p>
+</div>
+<div class="flex h-10 cursor-pointer shrink-0 items-center justify-center gap-x-2 rounded-full border border-slate-300 dark:border-slate-700 bg-background-light dark:bg-background-dark pl-3 pr-4">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400" style="font-size: 20px;">history_edu</span>
+<p class="text-slate-800 dark:text-white text-sm font-medium leading-normal">History</p>
+</div>
+<div class="flex h-10 cursor-pointer shrink-0 items-center justify-center gap-x-2 rounded-full border border-slate-300 dark:border-slate-700 bg-background-light dark:bg-background-dark pl-3 pr-4">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400" style="font-size: 20px;">public</span>
+<p class="text-slate-800 dark:text-white text-sm font-medium leading-normal">Geography</p>
+</div>
+<div class="flex h-10 cursor-pointer shrink-0 items-center justify-center gap-x-2 rounded-full border border-slate-300 dark:border-slate-700 bg-background-light dark:bg-background-dark pl-3 pr-4">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400" style="font-size: 20px;">health_cross</span>
+<p class="text-slate-800 dark:text-white text-sm font-medium leading-normal">CRE</p>
+</div>
+<div class="flex h-10 cursor-pointer shrink-0 items-center justify-center gap-x-2 rounded-full border border-slate-300 dark:border-slate-700 bg-background-light dark:bg-background-dark pl-3 pr-4">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400" style="font-size: 20px;">add</span>
+<p class="text-slate-800 dark:text-white text-sm font-medium leading-normal">Other</p>
+</div>
+</div>
+</div>
+<!-- Fixed Bottom CTA Bar -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex flex-col items-center gap-4">
+<button class="w-full h-14 rounded-full bg-primary text-background-dark text-base font-bold flex items-center justify-center">Next</button>
+<a class="text-primary font-medium text-sm" href="#">Skip for now</a>
+</div>
+</div>
+</div>
+</body></html>

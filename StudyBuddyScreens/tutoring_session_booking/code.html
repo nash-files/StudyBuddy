@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Session Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#30e877",
+              "background-light": "#f6f8f7",
+              "background-dark": "#112117",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-gray-200 dark:border-white/10">
+<div class="text-black dark:text-white flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-black dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Session Details</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-black dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+<main class="pb-28">
+<!-- Profile Header -->
+<div class="flex p-4 @container">
+<div class="flex w-full flex-col gap-4">
+<div class="flex gap-4 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-20 w-20 min-w-[5rem]" data-alt="Tutor's profile picture, a portrait of a smiling young man." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA0qux-AF3bEZBDUNVKuj6f6BICqdK3RYUXP7EUQevSQFctSjlFPewfZlqVQm3yfZuan2rdFKzMmConUxLJjsrvSzZEBeLErXAyYaQFqE6nH85f3OCvm7QAGrUMjur2TEj9hoy2WHTWXxoGPe6pSYUt4vj_SUJ7wcUL_tv0ZO7kf3wgKMjhY1Jd99C_Udj6rU5VQO4B_yt-R4WYOMaSdPybg6L0u5iWJo5pch9q4SB5ZpSUh-2oOm3GOyEuoYMBZHcrNtfwJfN7hKQ");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-black dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Daniel A.</p>
+<p class="text-gray-500 dark:text-primary/70 text-base font-normal leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined !text-base text-yellow-400" style="font-variation-settings: 'FILL' 1;">star</span> 4.5 (120 reviews)
+                            </p>
+<p class="text-primary text-base font-medium leading-normal bg-primary/20 px-2 py-0.5 rounded-full w-fit mt-1">Verified Tutor</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Headline Text -->
+<h1 class="text-black dark:text-white tracking-light text-[32px] font-bold leading-tight px-4 text-left pb-3 pt-4">P7 Mathematics - Algebra Basics</h1>
+<!-- Description List -->
+<div class="px-4 grid grid-cols-2">
+<div class="flex flex-col gap-1 border-t border-solid border-gray-200 dark:border-white/20 py-4 pr-2">
+<p class="text-gray-500 dark:text-primary/70 text-sm font-normal leading-normal">Price</p>
+<p class="text-black dark:text-white text-sm font-normal leading-normal">5,000 UGX</p>
+</div>
+<div class="flex flex-col gap-1 border-t border-solid border-gray-200 dark:border-white/20 py-4 pl-2">
+<p class="text-gray-500 dark:text-primary/70 text-sm font-normal leading-normal">Duration</p>
+<p class="text-black dark:text-white text-sm font-normal leading-normal">45 Minutes</p>
+</div>
+<div class="flex flex-col gap-1 border-t border-solid border-gray-200 dark:border-white/20 py-4 pr-2">
+<p class="text-gray-500 dark:text-primary/70 text-sm font-normal leading-normal">Language</p>
+<p class="text-black dark:text-white text-sm font-normal leading-normal">English</p>
+</div>
+<div class="flex flex-col gap-1 border-t border-solid border-gray-200 dark:border-white/20 py-4 pl-2">
+<p class="text-gray-500 dark:text-primary/70 text-sm font-normal leading-normal">Level</p>
+<p class="text-black dark:text-white text-sm font-normal leading-normal">Primary 7</p>
+</div>
+</div>
+<!-- Accordions -->
+<div class="flex flex-col p-4">
+<details class="flex flex-col border-t border-gray-200 dark:border-white/20 py-2 group" open="">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2">
+<p class="text-black dark:text-white text-base font-medium leading-normal">About this Session</p>
+<div class="text-black dark:text-white group-open:rotate-180 transition-transform">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</summary>
+<p class="text-gray-600 dark:text-primary/70 text-sm font-normal leading-normal pb-2">This session will cover the fundamentals of algebraic expressions, including variables, coefficients, and basic operations. Perfect for students preparing for their Primary Leaving Examinations.</p>
+</details>
+<details class="flex flex-col border-t border-gray-200 dark:border-white/20 py-2 group">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2">
+<p class="text-black dark:text-white text-base font-medium leading-normal">About the Tutor</p>
+<div class="text-black dark:text-white group-open:rotate-180 transition-transform">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</summary>
+<p class="text-gray-600 dark:text-primary/70 text-sm font-normal leading-normal pb-2">Daniel is a certified teacher with 5+ years of experience helping students excel in Mathematics. He is passionate about making learning fun and accessible for everyone.</p>
+</details>
+</div>
+<!-- Scheduling Module -->
+<div class="px-4 py-4 space-y-6">
+<h3 class="text-black dark:text-white text-xl font-bold">Select a Date &amp; Time</h3>
+<!-- Calendar View -->
+<div class="flex space-x-3 overflow-x-auto pb-2 -mx-4 px-4">
+<div class="flex flex-col items-center justify-center p-2 rounded-lg bg-primary/20 border-2 border-primary w-16 text-center shrink-0">
+<p class="text-sm font-medium text-primary">Mon</p>
+<p class="text-xl font-bold text-black dark:text-white">15</p>
+</div>
+<div class="flex flex-col items-center justify-center p-2 rounded-lg bg-gray-100 dark:bg-white/10 w-16 text-center shrink-0">
+<p class="text-sm font-medium text-gray-500 dark:text-primary/70">Tue</p>
+<p class="text-xl font-bold text-black dark:text-white">16</p>
+</div>
+<div class="flex flex-col items-center justify-center p-2 rounded-lg bg-gray-100 dark:bg-white/10 w-16 text-center shrink-0">
+<p class="text-sm font-medium text-gray-500 dark:text-primary/70">Wed</p>
+<p class="text-xl font-bold text-black dark:text-white">17</p>
+</div>
+<div class="flex flex-col items-center justify-center p-2 rounded-lg bg-gray-100 dark:bg-white/10 w-16 text-center shrink-0">
+<p class="text-sm font-medium text-gray-500 dark:text-primary/70">Thu</p>
+<p class="text-xl font-bold text-black dark:text-white">18</p>
+</div>
+<div class="flex flex-col items-center justify-center p-2 rounded-lg bg-gray-100 dark:bg-white/10 w-16 text-center shrink-0">
+<p class="text-sm font-medium text-gray-500 dark:text-primary/70">Fri</p>
+<p class="text-xl font-bold text-black dark:text-white">19</p>
+</div>
+</div>
+<!-- AI Suggestion Chip -->
+<div class="bg-yellow-400/20 text-yellow-700 dark:text-yellow-300 p-3 rounded-lg flex items-center gap-3">
+<span class="material-symbols-outlined">auto_awesome</span>
+<p class="text-sm font-medium">Best time for you: Wed, 5:00 PM</p>
+</div>
+<!-- Time Slot Grid -->
+<div class="grid grid-cols-3 gap-3">
+<button class="py-3 px-2 rounded-lg bg-gray-100 dark:bg-white/10 text-black dark:text-white font-semibold">4:00 PM</button>
+<button class="py-3 px-2 rounded-lg bg-primary/20 text-primary border-2 border-primary font-semibold">5:00 PM</button>
+<button class="py-3 px-2 rounded-lg bg-gray-100 dark:bg-white/10 text-black dark:text-white font-semibold">6:00 PM</button>
+<button class="py-3 px-2 rounded-lg bg-gray-200 dark:bg-white/5 text-gray-400 dark:text-white/30 font-semibold cursor-not-allowed" disabled="">7:00 PM</button>
+<button class="py-3 px-2 rounded-lg bg-gray-100 dark:bg-white/10 text-black dark:text-white font-semibold">8:00 PM</button>
+</div>
+</div>
+<!-- Review/Rating Section -->
+<div class="px-4 py-4 space-y-4">
+<h3 class="text-black dark:text-white text-xl font-bold">What Students Say</h3>
+<div class="space-y-4">
+<div class="p-4 rounded-xl bg-gray-100 dark:bg-white/10">
+<div class="flex items-center justify-between mb-2">
+<p class="font-bold text-black dark:text-white">Sarah N.</p>
+<div class="flex items-center gap-1 text-yellow-400">
+<span class="material-symbols-outlined !text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="text-sm text-gray-600 dark:text-primary/70">"Daniel is an amazing tutor! He made algebra so easy to understand. Highly recommended!"</p>
+</div>
+<div class="p-4 rounded-xl bg-gray-100 dark:bg-white/10">
+<div class="flex items-center justify-between mb-2">
+<p class="font-bold text-black dark:text-white">John K.</p>
+<div class="flex items-center gap-1 text-yellow-400">
+<span class="material-symbols-outlined !text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-base">star</span>
+</div>
+</div>
+<p class="text-sm text-gray-600 dark:text-primary/70">"A very good session. I feel much more confident for my exams now."</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Sticky CTA Button -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-background-light dark:bg-background-dark border-t border-gray-200 dark:border-white/10">
+<button class="w-full bg-primary text-background-dark dark:text-background-dark font-bold py-4 px-6 rounded-xl shadow-lg">
+                Book Session (5,000 UGX)
+            </button>
+</div>
+</div>
+</body></html>

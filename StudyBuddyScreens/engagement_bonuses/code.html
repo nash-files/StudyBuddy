@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Engagement Bonuses</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2bee75",
+            "background-light": "#f6f8f7",
+            "background-dark": "#102217",
+          },
+          fontFamily: {
+            "display": ["Lexend"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style type="text/tailwindcss">
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body>
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden font-display" style='font-family: Lexend, "Noto Sans", sans-serif;'>
+<!-- Top App Bar -->
+<div class="flex flex-col gap-2 bg-background-light dark:bg-background-dark p-4 pb-2">
+<div class="flex items-center h-12 justify-between">
+<div class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-center rounded-full bg-white/10">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+</div>
+<p class="text-slate-900 dark:text-white tracking-light text-[28px] font-bold leading-tight">Engagement Bonuses</p>
+</div>
+<!-- Balance Section -->
+<div class="px-4 pt-4">
+<div class="rounded-lg bg-emerald-900/60 dark:bg-emerald-900/40 p-4">
+<p class="text-slate-300 dark:text-gray-400 text-sm font-normal leading-normal">Your total earned bonus balance.</p>
+<h1 class="text-white tracking-light text-[32px] font-bold leading-tight pt-1">UGX 1,200</h1>
+</div>
+</div>
+<!-- Segmented Buttons -->
+<div class="flex px-4 py-4">
+<div class="flex h-10 flex-1 items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-slate-900 has-[:checked]:shadow-sm has-[:checked]:text-slate-900 has-[:checked]:dark:text-white text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Available Bonuses</span>
+<input checked="" class="invisible w-0" name="bonus-toggle" type="radio" value="Available Bonuses"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-slate-900 has-[:checked]:shadow-sm has-[:checked]:text-slate-900 has-[:checked]:dark:text-white text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal transition-colors">
+<span class="truncate">My Rewards</span>
+<input class="invisible w-0" name="bonus-toggle" type="radio" value="My Rewards"/>
+</label>
+</div>
+</div>
+<!-- Available Bonuses Section -->
+<div class="flex flex-col gap-4 px-4 pb-24">
+<!-- Financial Tip Card -->
+<div class="flex items-start gap-4 rounded-lg bg-primary/20 dark:bg-primary/10 p-4">
+<div class="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary/30 text-primary">
+<span class="material-symbols-outlined text-xl">lightbulb</span>
+</div>
+<div class="flex flex-col">
+<p class="text-sm font-bold text-slate-800 dark:text-white">Financial Tip</p>
+<p class="text-sm text-slate-600 dark:text-slate-300">Saving even a small amount like 10% of your earnings can make a big difference over time!</p>
+</div>
+</div>
+<!-- Bonus Opportunity Card 1: Daily Quiz -->
+<div class="flex flex-col items-stretch justify-start rounded-lg bg-white dark:bg-slate-900 shadow-sm">
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4">
+<div class="flex items-center gap-3">
+<div class="flex size-10 items-center justify-center rounded-full bg-violet-100 dark:bg-violet-900/50 text-violet-500 dark:text-violet-400">
+<span class="material-symbols-outlined">quiz</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-white text-base font-bold leading-tight">Daily Quiz Challenge</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Test your knowledge and earn daily.</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-3 pt-2">
+<p class="text-primary text-sm font-medium">Earn UGX 200</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-9 px-4 bg-primary text-slate-900 text-sm font-medium leading-normal">
+<span class="truncate">Start Quiz</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Bonus Opportunity Card 2: Refer a Friend -->
+<div class="flex flex-col items-stretch justify-start rounded-lg bg-white dark:bg-slate-900 shadow-sm">
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4">
+<div class="flex items-center gap-3">
+<div class="flex size-10 items-center justify-center rounded-full bg-teal-100 dark:bg-teal-900/50 text-teal-500 dark:text-teal-400">
+<span class="material-symbols-outlined">group_add</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-white text-base font-bold leading-tight">Refer a Friend</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Share the love and get rewarded.</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-3 pt-2">
+<p class="text-primary text-sm font-medium">Earn UGX 500</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-9 px-4 bg-primary text-slate-900 text-sm font-medium leading-normal">
+<span class="truncate">Share Code</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Bonus Opportunity Card 3: Complete Profile -->
+<div class="flex flex-col items-stretch justify-start rounded-lg bg-white dark:bg-slate-900 shadow-sm">
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-3 p-4">
+<div class="flex items-center gap-3">
+<div class="flex size-10 items-center justify-center rounded-full bg-orange-100 dark:bg-orange-900/50 text-orange-500 dark:text-orange-400">
+<span class="material-symbols-outlined">account_circle</span>
+</div>
+<div class="flex flex-col grow">
+<p class="text-slate-900 dark:text-white text-base font-bold leading-tight">Complete Your Profile</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Fill in your details for a bonus.</p>
+</div>
+<p class="text-primary text-sm font-medium shrink-0">Earn UGX 100</p>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<div class="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-1.5">
+<div class="bg-primary h-1.5 rounded-full" style="width: 75%"></div>
+</div>
+<span class="text-xs text-slate-500 dark:text-slate-400">75%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Action Button -->
+<div class="fixed bottom-4 right-4 z-10">
+<button class="flex h-14 w-36 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-base font-medium leading-normal shadow-lg">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="truncate">Cash Out</span>
+</button>
+</div>
+</div>
+</body></html>

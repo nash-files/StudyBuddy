@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Study Buddy Network</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#FCDC00", /* Yellow from Ugandan flag */
+                "secondary": "#009E7F", /* Teal for secondary elements */
+                "accent-red": "#D90000", /* Red from Ugandan flag */
+                "accent-black": "#000000", /* Black from Ugandan flag */
+                "background-light": "#f6f8f7",
+                "background-dark": "#102218",
+                "text-light": "#102218",
+                "text-dark": "#f6f8f7",
+                "text-muted-light": "#555F5A",
+                "text-muted-dark": "#A0B5A9",
+              },
+              fontFamily: {
+                "display": ["Lexend", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<div class="flex flex-col h-full grow">
+<!-- Header Section -->
+<header class="flex justify-center items-center py-6 px-4">
+<div class="flex items-center gap-2">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-secondary">
+<span class="material-symbols-outlined text-white text-2xl">school</span>
+</div>
+<span class="text-xl font-bold text-text-light dark:text-text-dark">Study Buddy</span>
+</div>
+</header>
+<!-- Hero Section -->
+<main class="flex flex-col grow justify-center items-center px-4">
+<!-- Illustration -->
+<div class="flex w-full max-w-sm justify-center py-6">
+<img class="rounded-xl object-cover aspect-square w-full h-auto max-w-[320px]" data-alt="Vibrant illustration of diverse Ugandan students collaborating and learning together on their phones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1tEQd_CIDAJbNnGeQJhdLRNNcccz2PpLM1E7-EXwDBCEc2prKbiRZWjzGrCwm3qB2yIkUR7_7fwnDeF7zPy6D7vQeGeM67MGLCvefi5BDJdpzzSZTovrE-ZHvy5KJjR2CqjBs4fiDqNYBdlydZSDglQQtJke7XNjRhA5EuCgw47uSOV17MKjsoSGgi1LN96K_hOtGj_44Mu4nZJTO42qXaKI-OP7BMQ-tZmgQiPyi_k5zeQzxntUlt-10HyIi625DhoXhxeXfSK4"/>
+</div>
+<!-- Headline & Sub-headline -->
+<div class="text-center pt-6">
+<h1 class="text-text-light dark:text-text-dark tracking-tight text-3xl md:text-4xl font-bold leading-tight">Learn Together, Earn Together</h1>
+<p class="text-text-muted-light dark:text-text-muted-dark text-base font-normal leading-normal pt-3 max-w-md mx-auto">
+                        Join Uganda's top student network to solve problems with peers and earn mobile money.
+                    </p>
+</div>
+</main>
+<!-- CTA Section -->
+<footer class="w-full pt-8 pb-6">
+<div class="flex justify-center">
+<div class="flex w-full flex-1 gap-3 max-w-[480px] flex-col items-stretch px-4 py-3">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-5 bg-primary text-accent-black text-base font-bold leading-normal tracking-[0.015em] w-full shadow-lg">
+<span class="truncate">Get Started</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-5 bg-secondary/20 dark:bg-secondary/30 text-text-light dark:text-text-dark text-base font-bold leading-normal tracking-[0.015em] w-full">
+<span class="material-symbols-outlined mr-2">call</span>
+<span class="truncate">Continue with Phone</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-5 bg-transparent border border-text-muted-light/30 dark:border-text-muted-dark/30 text-text-light dark:text-text-dark text-base font-bold leading-normal tracking-[0.015em] w-full">
+<span class="material-symbols-outlined mr-2">mail</span>
+<span class="truncate">Continue with Email</span>
+</button>
+</div>
+</div>
+<p class="text-text-muted-light dark:text-text-muted-dark text-sm font-normal leading-normal pb-3 pt-4 px-4 text-center">
+                    Already have an account? <a class="font-bold underline text-secondary" href="#">Log In</a>
+</p>
+</footer>
+</div>
+</div>
+</body></html>

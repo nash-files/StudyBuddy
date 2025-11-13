@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Offline Mode</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#38e079",
+            "background-light": "#f6f8f7",
+            "background-dark": "#122017",
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark">
+<!-- Top App Bar -->
+<div class="flex items-center p-4 pb-2">
+<div class="flex size-12 shrink-0 items-center justify-start text-zinc-900 dark:text-white">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-zinc-900 dark:text-white">Offline Mode</h2>
+<div class="flex size-12 shrink-0 items-center"></div>
+</div>
+<!-- Status Card -->
+<div class="p-4">
+<div class="flex flex-col gap-4 rounded-xl bg-zinc-200/50 dark:bg-white/5 p-4">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-amber-500/20 text-amber-500">
+<span class="material-symbols-outlined">cloud_off</span>
+</div>
+<div class="flex flex-col">
+<p class="text-base font-bold leading-tight text-zinc-900 dark:text-white">You are currently offline</p>
+<p class="text-sm font-normal leading-normal text-zinc-600 dark:text-zinc-400">Access your downloaded content below.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Sync Action Button -->
+<div class="flex px-4 py-3">
+<button class="flex h-12 min-w-[84px] max-w-[480px] flex-1 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-xl bg-primary px-5 pl-5 text-background-dark text-base font-bold leading-normal tracking-[0.015em]">
+<span class="material-symbols-outlined text-background-dark">sync</span>
+<span class="truncate">Try Reconnecting</span>
+</button>
+</div>
+<!-- Storage Indicator -->
+<div class="px-4 pt-4">
+<h3 class="text-lg font-bold leading-tight tracking-[-0.015em] text-zinc-900 dark:text-white pb-2">Offline Storage</h3>
+<div class="flex flex-col gap-2 rounded-xl bg-zinc-200/50 dark:bg-white/5 p-4">
+<div class="flex justify-between gap-6">
+<p class="text-base font-medium leading-normal text-zinc-900 dark:text-white">Storage Used</p>
+<p class="text-sm font-normal leading-normal text-zinc-600 dark:text-zinc-400">250 MB / 500 MB</p>
+</div>
+<div class="rounded-full bg-zinc-300 dark:bg-zinc-700">
+<div class="h-2 rounded-full bg-primary" style="width: 50%;"></div>
+</div>
+</div>
+</div>
+<!-- Downloaded Sessions Section -->
+<div class="px-4 pt-6">
+<h3 class="text-lg font-bold leading-tight tracking-[-0.015em] text-zinc-900 dark:text-white pb-2">My Downloaded Sessions</h3>
+<div class="flex flex-col gap-3">
+<!-- Downloaded Item 1 -->
+<div class="flex items-center gap-4 rounded-xl bg-zinc-200/50 dark:bg-white/5 p-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">play_lesson</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-zinc-900 dark:text-white">Introduction to Algebra</p>
+<p class="text-sm text-zinc-600 dark:text-zinc-400">Mathematics • 15.4 MB</p>
+</div>
+<button class="flex h-10 w-10 items-center justify-center text-zinc-500 dark:text-zinc-400">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<!-- Downloaded Item 2 -->
+<div class="flex items-center gap-4 rounded-xl bg-zinc-200/50 dark:bg-white/5 p-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">play_lesson</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-zinc-900 dark:text-white">The Water Cycle</p>
+<p class="text-sm text-zinc-600 dark:text-zinc-400">Geography • 22.1 MB</p>
+</div>
+<button class="flex h-10 w-10 items-center justify-center text-zinc-500 dark:text-zinc-400">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Queued Transactions Section -->
+<div class="px-4 pt-6">
+<h3 class="text-lg font-bold leading-tight tracking-[-0.015em] text-zinc-900 dark:text-white pb-2">Pending Transactions</h3>
+<!-- Empty State Example -->
+<div class="flex flex-col items-center justify-center gap-2 rounded-xl bg-zinc-200/50 dark:bg-white/5 p-8 text-center">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">receipt_long</span>
+</div>
+<p class="font-bold text-zinc-900 dark:text-white">No Pending Transactions</p>
+<p class="text-sm text-zinc-600 dark:text-zinc-400">You have no pending transactions to sync.</p>
+</div>
+</div>
+<div class="h-10"></div>
+</div>
+</body></html>

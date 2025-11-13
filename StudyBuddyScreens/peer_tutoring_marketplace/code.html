@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html class="light dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Peer Tutoring Marketplace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#39E079", secondary: "#FFC107", success: "#28A745", danger: "#DC3545", "background-light": "#f6f8f7", "background-dark": "#122017", "text-light": "#6C757D", "text-dark": "#adb5bd", "card-light": "#FFFFFF", "card-dark": "#182131", "border-light": "#E9ECEF", "border-dark": "#2a3649"}, fontFamily: {display: "Lexend"}, borderRadius: {DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px"}}}};</script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden pb-28">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-slate-800 dark:text-slate-200 text-3xl">menu</span>
+</div>
+<h1 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Marketplace</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-slate-800 dark:text-slate-200 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-3xl">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1">
+<!-- Info Banner -->
+<div class="px-4 pt-2">
+<div class="flex items-start gap-3 rounded-lg bg-primary/10 dark:bg-primary/20 p-3">
+<span class="material-symbols-outlined text-primary dark:text-sky-300 mt-1">verified_user</span>
+<div class="flex-1">
+<p class="text-sm font-semibold text-primary dark:text-sky-300">Secure Payments with Escrow</p>
+<p class="text-xs text-text-light dark:text-text-dark mt-0.5">Your payment is held securely until the session is complete.</p>
+</div>
+<button class="text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3 mt-2">
+<label class="flex flex-col min-w-40 h-14 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-text-light dark:text-text-dark flex border-none bg-border-light dark:bg-card-dark items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-slate-800 dark:text-slate-200 focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-border-light dark:bg-card-dark h-full placeholder:text-text-light dark:placeholder:text-text-dark px-4 pl-2 text-base font-normal leading-normal" placeholder="Search for subjects, tutors..." value=""/>
+</div>
+</label>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-2 p-3 pt-0 overflow-x-auto">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white pl-4 pr-4">
+<p class="text-sm font-medium leading-normal">All</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-border-light dark:bg-card-dark pl-4 pr-4">
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal">P7 Science</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-border-light dark:bg-card-dark pl-4 pr-4">
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal">S4 History</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-border-light dark:bg-card-dark pl-4 pr-4">
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal">Top Rated</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-border-light dark:bg-card-dark pl-4 pr-4">
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal">Available</p>
+</button>
+</div>
+<!-- Tutor Cards Section -->
+<div class="flex flex-col gap-4 px-4">
+<!-- Tutor Card 1 -->
+<div class="flex flex-col gap-4 rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-sm border border-border-light dark:border-border-dark">
+<div class="flex items-center gap-3">
+<img class="h-14 w-14 rounded-full object-cover" data-alt="Profile picture of Sarah Nabwire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCd77ElHUsk_8XcWHpMtyl4ots2Gq2FvQ3EaaxASX1Ir23_3sQWuXuNcK8oquLZF8Iu5BiGE6MdGQGPb66-l8e50kj1dEH0M8lW9yrm8DybSHx-3UD_LhOzVYhBRHFhrNqFnzVpqqu3WGOc8F25CqvPIpdan-2PFkOgmMUi_oY6OBoOJh6RrTy0xL18UQufcWi31uztpy16iiG9OyD5UzvC8Yy8oaja-Vh36944rAL6cSOAwZtK69lsQowo7B8yuBPAcdJieHdyMSE"/>
+<div class="flex-1">
+<div class="flex items-center gap-1.5">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight">Sarah Nabwire</p>
+<span class="material-symbols-outlined text-success text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="text-text-light dark:text-text-dark text-sm font-normal leading-normal">Primary Leaving Examinations - Math</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-secondary text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium">4.9 <span class="text-text-light dark:text-text-dark font-normal">(82 reviews)</span></p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between gap-4">
+<p class="text-base font-bold text-primary dark:text-sky-400">UGX 2,500/hr</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-white text-sm font-medium leading-normal">
+<span class="truncate">Book Now</span>
+</button>
+</div>
+</div>
+<!-- Tutor Card 2 -->
+<div class="flex flex-col gap-4 rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-sm border border-border-light dark:border-border-dark">
+<div class="flex items-center gap-3">
+<img class="h-14 w-14 rounded-full object-cover" data-alt="Profile picture of John Bosco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgA8FK0MUAnts7om02Q6kGqInyGnbgd_Wa-V34T206PshUj5xiBgn3bofURMjWEgcCviPJMZDKqppb7HgEwUGWVGn6HuGfiGzAVX523lZfY05PMELG2KfCIIPoIlPSU5jPDv2eyV2nbcV8DV1fOt8qM_yOTV7ccV3q1ELB5m8jI-OyfVZH4Eng8AmXKyfve25LxxQHEGTtGh-I7__ZXQWgbBmPNNN3QB5y4X6FWhKhJnPnLV1EUCmksBj0SOnZZAR7xwZ2jlZ3CPs"/>
+<div class="flex-1">
+<div class="flex items-center gap-1.5">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight">John Bosco</p>
+<span class="material-symbols-outlined text-success text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="text-text-light dark:text-text-dark text-sm font-normal leading-normal">A-Level Biology Specialist</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-secondary text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium">4.7 <span class="text-text-light dark:text-text-dark font-normal">(51 reviews)</span></p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between gap-4">
+<p class="text-base font-bold text-primary dark:text-sky-400">UGX 3,000/hr</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary/20 dark:bg-primary/30 text-primary dark:text-sky-300 text-sm font-medium leading-normal">
+<span class="truncate">View Schedule</span>
+</button>
+</div>
+</div>
+<!-- Tutor Card 3 -->
+<div class="flex flex-col gap-4 rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-sm border border-border-light dark:border-border-dark">
+<div class="flex items-center gap-3">
+<img class="h-14 w-14 rounded-full object-cover" data-alt="Profile picture of Aisha Nakato" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsZb1qLF76UZ5cn38hHPr_naVtdGes7NqPEPQGFWx0MQKxuqMDMCUpEIA56J0ubLxxSb2iWZIMxHqH_jGylhbNNAX7ZSQA2TMBPmrdeFSCSJTB0oV2I-VMU6wCPKIXdk9jXyr87V0UOgoxNdO5f1EVlgF3P_FO2OTfOiOhdXDjuGVaYPqB4BDo2IGHUfW3L6eyB_Ff4lQBvnvQLBP14fdx0LKw-KkUKDgx8tcnfD4Hip9sVRMlZH9u0Kmxt2-T6DXwwhsXenBzMlg"/>
+<div class="flex-1">
+<div class="flex items-center gap-1.5">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight">Aisha Nakato</p>
+<span class="material-symbols-outlined text-success text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="text-text-light dark:text-text-dark text-sm font-normal leading-normal">S4 History &amp; Government</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-secondary text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium">4.8 <span class="text-text-light dark:text-text-dark font-normal">(65 reviews)</span></p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between gap-4">
+<p class="text-base font-bold text-primary dark:text-sky-400">UGX 2,000/hr</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-white text-sm font-medium leading-normal">
+<span class="truncate">Book Now</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- AI Scheduling FAB -->
+<div class="fixed bottom-24 right-4 z-30">
+<button class="flex h-14 w-14 cursor-pointer items-center justify-center overflow-hidden rounded-xl bg-secondary text-slate-900 shadow-lg">
+<span class="material-symbols-outlined text-3xl">auto_awesome</span>
+</button>
+</div>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 z-20 flex h-20 items-center justify-around border-t border-border-light dark:border-border-dark bg-card-light/80 dark:bg-card-dark/80 backdrop-blur-sm">
+<a class="flex flex-col items-center gap-1 text-primary dark:text-sky-400" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">storefront</span>
+<p class="text-xs font-bold">Marketplace</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-light dark:text-text-dark" href="#">
+<span class="material-symbols-outlined">event_available</span>
+<p class="text-xs font-medium">My Sessions</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-light dark:text-text-dark" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<p class="text-xs font-medium">Messages</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-light dark:text-text-dark" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs font-medium">Profile</p>
+</a>
+</nav>
+</div>
+</body></html>

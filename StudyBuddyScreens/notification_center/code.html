@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notification Center</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#39E079", "background-light": "#f6f8f7", "background-dark": "#122017", success: "#4CAF50", info: "#2196F3", alert: "#F44336"}, fontFamily: {display: "Lexend"}, borderRadius: {DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px"}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative mx-auto flex h-auto min-h-screen w-full max-w-md flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex flex-col bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center justify-start text-black dark:text-white">
+<!-- Back button can be added here if needed -->
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center text-black dark:text-white">Notifications</h2>
+<div class="flex w-12 items-center justify-end">
+<p class="text-primary-500 text-sm font-bold leading-normal tracking-[0.015em] shrink-0 whitespace-nowrap">Mark all as read</p>
+</div>
+</div>
+<!-- Tabs -->
+<div class="pb-3 px-4">
+<div class="flex border-b border-gray-200 dark:border-gray-700 justify-between">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-black dark:text-white pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">All</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-500 dark:text-gray-400 pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Sessions</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-500 dark:text-gray-400 pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Earnings</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-500 dark:text-gray-400 pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">System</p>
+</a>
+</div>
+</div>
+</div>
+<!-- Notification List -->
+<div class="flex flex-col gap-2 px-4 py-4">
+<!-- Earning Notification (Unread) -->
+<div class="relative flex items-center gap-4 bg-white dark:bg-zinc-800 p-4 rounded-xl min-h-[72px] justify-between shadow-sm">
+<div class="absolute left-0 top-1/2 -translate-y-1/2 h-5 w-1.5 rounded-r-full bg-primary-500"></div>
+<div class="flex items-center gap-4 pl-3">
+<div class="text-white flex items-center justify-center rounded-full bg-success shrink-0 size-10">
+<span class="material-symbols-outlined" style="font-size: 20px;">payments</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-black dark:text-white text-base font-medium leading-normal line-clamp-1">You've earned UGX 5,000</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Well done on your last session!</p>
+</div>
+</div>
+<div class="shrink-0"><p class="text-gray-400 dark:text-gray-500 text-sm font-normal leading-normal">5m ago</p></div>
+</div>
+<!-- Session Reminder Notification (Unread) -->
+<div class="relative flex items-center gap-4 bg-white dark:bg-zinc-800 p-4 rounded-xl min-h-[72px] justify-between shadow-sm">
+<div class="absolute left-0 top-1/2 -translate-y-1/2 h-5 w-1.5 rounded-r-full bg-primary-500"></div>
+<div class="flex items-center gap-4 pl-3">
+<div class="text-white flex items-center justify-center rounded-full bg-info shrink-0 size-10">
+<span class="material-symbols-outlined" style="font-size: 20px;">calendar_today</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-black dark:text-white text-base font-medium leading-normal line-clamp-1">Session Reminder</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Your Physics session with John starts in 15 mins.</p>
+</div>
+</div>
+<div class="shrink-0"><p class="text-gray-400 dark:text-gray-500 text-sm font-normal leading-normal">1h ago</p></div>
+</div>
+<!-- New Match Notification (Read) -->
+<div class="flex items-center gap-4 bg-white/70 dark:bg-zinc-800/50 p-4 rounded-xl min-h-[72px] justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-full bg-alert shrink-0 size-10">
+<span class="material-symbols-outlined" style="font-size: 20px;">group_add</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-black dark:text-white text-base font-medium leading-normal line-clamp-1">New Match Found</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">You've been matched for 'Advanced Algebra'.</p>
+</div>
+</div>
+<div class="shrink-0"><p class="text-gray-400 dark:text-gray-500 text-sm font-normal leading-normal">3h ago</p></div>
+</div>
+<!-- Content Approval Notification (Read) -->
+<div class="flex items-center gap-4 bg-white/70 dark:bg-zinc-800/50 p-4 rounded-xl min-h-[72px] justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-full bg-success shrink-0 size-10">
+<span class="material-symbols-outlined" style="font-size: 20px;">thumb_up</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-black dark:text-white text-base font-medium leading-normal line-clamp-1">Content Approved</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Your notes on 'Organic Chemistry' are live.</p>
+</div>
+</div>
+<div class="shrink-0"><p class="text-gray-400 dark:text-gray-500 text-sm font-normal leading-normal">1d ago</p></div>
+</div>
+<!-- System Announcement Notification (Read) -->
+<div class="flex items-center gap-4 bg-white/70 dark:bg-zinc-800/50 p-4 rounded-xl min-h-[72px] justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-full bg-info shrink-0 size-10">
+<span class="material-symbols-outlined" style="font-size: 20px;">campaign</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-black dark:text-white text-base font-medium leading-normal line-clamp-1">New 'Study Streak' Feature</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Learn more about our latest update.</p>
+</div>
+</div>
+<div class="shrink-0"><p class="text-gray-400 dark:text-gray-500 text-sm font-normal leading-normal">2d ago</p></div>
+</div>
+<!-- Empty State Example (commented out) -->
+<!-- 
+            <div class="flex flex-col items-center justify-center text-center py-20 px-4">
+                <div class="flex items-center justify-center size-24 bg-gray-100 dark:bg-zinc-800 rounded-full mb-6">
+                    <span class="material-symbols-outlined text-gray-400 dark:text-gray-500" style="font-size: 48px;">notifications_off</span>
+                </div>
+                <h3 class="text-lg font-bold text-black dark:text-white">No new notifications yet</h3>
+                <p class="text-gray-500 dark:text-gray-400 mt-2 max-w-xs">All your updates and important announcements will appear right here.</p>
+            </div>
+            -->
+</div>
+</div>
+</body></html>

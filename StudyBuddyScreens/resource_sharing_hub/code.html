@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Resource Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#39E079", secondary: "#50E3C2", "background-light": "#f6f8f7", "background-dark": "#122017", "surface-light": "#FFFFFF", "surface-dark": "#182234", "text-light-primary": "#333333", "text-dark-primary": "#FFFFFF", "text-light-secondary": "#888888", "text-dark-secondary": "#90a4cb"}, fontFamily: {display: "Lexend"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}}}};</script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-9" data-alt="User profile avatar of a student" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAwnJ8ERMgXulfHVwOsB-BPIjLqTT8-JtRWle7XzvoKj5oKwmpCYV3OyXLgNg-3X4omAm-bqFCSUgdPti8OekAMZjmN68xwyd2RVEj9rqNWDIbfldex6n5vmDORve9Q8IyCa7neeKanvsX3c2Ly_6yEHSDt_qSF_UNO8eaVp-xrt_POL_QhlOwb82zxaE7IVkEjdiV0eea-YHsoVPaLzYiKw9beJ_rBo2LoU5jdXk4MonwKCTzDeSVPM590wkItvoCPXeuNuz2wFDg");'></div>
+</div>
+<h2 class="text-text-light-primary dark:text-text-dark-primary text-lg font-bold leading-tight tracking-[-0.015em] flex-1">Resource Hub</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-text-light-primary dark:text-text-dark-primary gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-sm">
+<div class="text-text-light-secondary dark:text-text-dark-secondary flex border-none bg-surface-light dark:bg-surface-dark items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-text-light-primary dark:text-text-dark-primary focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-surface-light dark:bg-surface-dark h-full placeholder:text-text-light-secondary dark:placeholder:text-text-dark-secondary px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search by topic, subject..." value=""/>
+</div>
+</label>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-3 px-4 pb-4 overflow-x-auto">
+<div class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-primary pl-5 pr-5 shadow-md"><p class="text-white text-sm font-medium leading-normal">All</p></div>
+<div class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark pl-5 pr-5">
+<p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Notes</p>
+</div>
+<div class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark pl-5 pr-5">
+<p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Videos</p>
+</div>
+<div class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark pl-5 pr-5">
+<p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">My Uploads</p>
+</div>
+<div class="flex h-10 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark pl-5 pr-5">
+<p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Offline</p>
+</div>
+</div>
+<!-- Resource Cards Section -->
+<div class="flex flex-col gap-4 px-4 pb-24">
+<!-- Card 1: Notes -->
+<div class="flex flex-col gap-4 rounded-xl bg-surface-light dark:bg-surface-dark p-4 shadow-sm">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-[2_2_0px] flex-col gap-3">
+<div class="flex flex-col gap-1.5">
+<p class="text-primary text-sm font-medium leading-normal">P.7 Social Studies</p>
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-bold leading-tight">Complete Revision Notes for P.7</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Uploaded by Alex M.</p>
+</div>
+<!-- AI Tags -->
+<div class="flex flex-wrap gap-2">
+<span class="text-xs font-medium text-secondary bg-secondary/20 px-2 py-1 rounded-full">History</span>
+<span class="text-xs font-medium text-secondary bg-secondary/20 px-2 py-1 rounded-full">East Africa</span>
+</div>
+</div>
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-lg flex-1 shrink-0" data-alt="Document icon for revision notes" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATF6flFnmgAb1bSiqT0ciVQHI_kAKqPiOTOMU8qRRQUUAGF5yswpXZBa0wW-RjUt8V4SjgxciMsFhhQp0LCjq4tNxyXNlzWDHUSJHqBMK1yTa871BNlB0NHKOoM6-py_oFVKg74HqdwO0IbRUTNV_6FMXvGKwgNVitKavKuQzDGFjZDUXEfbaWiVGXA-dhJjY5eBM0o2E951ODgr5yA24Y09NHp8_RWdDKlNcAFXmNY2yi1JuBy6WGEDLthrcM3DHzhC1D_7UXfmA");'></div>
+</div>
+<!-- Reaction Bar -->
+<div class="flex items-center justify-between border-t border-black/10 dark:border-white/10 pt-3">
+<div class="flex flex-wrap gap-2">
+<div class="flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-text-light-secondary dark:text-text-dark-secondary !text-lg">visibility</span>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">1.2k</p>
+</div>
+<div class="flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-text-light-secondary dark:text-text-dark-secondary !text-lg">download</span>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">312</p>
+</div>
+</div>
+<button class="flex items-center justify-center gap-1.5 text-primary">
+<span class="material-symbols-outlined !text-xl">cloud_download</span>
+<span class="text-sm font-bold">Cache</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Video -->
+<div class="flex flex-col gap-4 rounded-xl bg-surface-light dark:bg-surface-dark p-4 shadow-sm">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-[2_2_0px] flex-col gap-3">
+<div class="flex flex-col gap-1.5">
+<p class="text-primary text-sm font-medium leading-normal">S.2 Biology</p>
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-bold leading-tight">The Human Heart (Video)</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Uploaded by Sarah K.</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="text-xs font-medium text-secondary bg-secondary/20 px-2 py-1 rounded-full">Circulatory System</span>
+<span class="text-xs font-medium text-secondary bg-secondary/20 px-2 py-1 rounded-full">Diagram</span>
+</div>
+</div>
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-lg flex-1 shrink-0 relative" data-alt="Video thumbnail showing a diagram of the human heart" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA6muUeXP-ZUyD2GCG5hLecmigAusLbTz7nadLC9xL6_1amnq_cDHT5HqCcK2RhXel4ksfvcyhaczrsHVCX1P9MN_GxYYXxyaOmSOk2yETFkl0LLuwUKOSY7zRHmXfTQ9htYoqESOwuBWHxQBNv-VeyGacCop3k4ZViP_D7QTwC24_mqCKgMc-TFBX5WDNoHa_o0QnZaYnZ07tanPYHtY_t99U21qYGSOtH8OEcy4CA0bqz0lcvsfI7NfbC4gkrSll2-iCLHSEfdZA");'>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-white !text-4xl">play_circle</span>
+</div>
+</div>
+</div>
+<!-- Reaction Bar -->
+<div class="flex items-center justify-between border-t border-black/10 dark:border-white/10 pt-3">
+<div class="flex flex-wrap gap-2">
+<div class="flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-text-light-secondary dark:text-text-dark-secondary !text-lg">visibility</span>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">4.8k</p>
+</div>
+<div class="flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-text-light-secondary dark:text-text-dark-secondary !text-lg">download</span>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">978</p>
+</div>
+</div>
+<div class="flex items-center justify-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined !text-xl">check_circle</span>
+<span class="text-sm font-bold">Cached</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Notes -->
+<div class="flex flex-col gap-4 rounded-xl bg-surface-light dark:bg-surface-dark p-4 shadow-sm">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-[2_2_0px] flex-col gap-3">
+<div class="flex flex-col gap-1.5">
+<p class="text-primary text-sm font-medium leading-normal">P.5 Science</p>
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-bold leading-tight">Photosynthesis Explained Simply</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Uploaded by David L.</p>
+</div>
+<!-- AI Tags -->
+<div class="flex flex-wrap gap-2">
+<span class="text-xs font-medium text-secondary bg-secondary/20 px-2 py-1 rounded-full">Biology</span>
+<span class="text-xs font-medium text-secondary bg-secondary/20 px-2 py-1 rounded-full">Plants</span>
+</div>
+</div>
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-lg flex-1 shrink-0" data-alt="Illustration of a green leaf" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDrUQtN9NgfARXNfAFnH8RRJdvADmPys1wiGFYRanlG74G7q2aLzwyc8FP521vpQA4IzvP34Nc9zzH8YNC3WLRUhexi6exVP9vxtmm81O6GpfiL8S8qsN14Zed5auogEf2oY3KSP16g3OpEyH2kogcSFsb_CvVI8vA42gU6a9-xJMXgIzrQSRA5j5z8W598sFuAE3igtfLqh8JdYnf1Dai70AccjguCBzsaHSLP9nx_Pg5IILRvq8Mp_b9_x5NKn-9WPq__9W7fm9M");'></div>
+</div>
+<!-- Reaction Bar -->
+<div class="flex items-center justify-between border-t border-black/10 dark:border-white/10 pt-3">
+<div class="flex flex-wrap gap-2">
+<div class="flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-text-light-secondary dark:text-text-dark-secondary !text-lg">visibility</span>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">850</p>
+</div>
+<div class="flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-text-light-secondary dark:text-text-dark-secondary !text-lg">download</span>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">150</p>
+</div>
+</div>
+<button class="flex items-center justify-center gap-1.5 text-primary">
+<span class="material-symbols-outlined !text-xl">cloud_download</span>
+<span class="text-sm font-bold">Cache</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Floating Action Button (FAB) -->
+<div class="fixed bottom-6 right-6 z-20">
+<button class="flex h-16 w-16 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-white shadow-lg transition-transform hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined !text-4xl">add</span>
+</button>
+</div>
+</div>
+</body></html>

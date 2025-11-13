@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>In-App Chat</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<script>tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#39E079", accent: "#DA0000", "background-light": "#f6f8f7", "background-dark": "#122017", "neutral-light": "#E0E0E0", "neutral-dark": "#2E2E2E", "text-light": "#212121", "text-dark": "#F5F5F5", "status-online": "#4CAF50"}, fontFamily: {display: "Lexend"}, borderRadius: {DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px"}}}};</script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-screen w-full flex-col group/design-root overflow-hidden">
+<!-- Header Bar -->
+<div class="flex shrink-0 items-center justify-between border-b border-neutral-light/50 dark:border-neutral-dark/50 bg-background-light dark:bg-background-dark p-3 shadow-sm">
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center rounded-full p-2 text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10" data-alt="Profile picture of Akech Suzan" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA0k412SoyaKX3aWtncGW2KS7lyzwRVGcCukkyv8z6PWNpuYl-lAidpspOWjw4Zu440VtYz1d6kzoNhiDtkmqGfEa7aPlCLfZg40XVP9J2HG9J9QCd4ctbFhLkokdpXy_8-2g8VOf8zWu5IVSg7547IvTDG5rswR0yCMT1UJNYLaRiNxtQ01ruC_8-M3GKOcHFE_lVHxb1Zb9lj_GjQjWpv9fLMO2QRBWXjK40mO3PG1rw_EZWHx5TZzQDd5HGcXGt8PuejQdmCW_o");'></div>
+<div class="flex flex-col">
+<h2 class="text-base font-bold leading-tight tracking-[-0.015em] text-text-light dark:text-text-dark">Akech Suzan</h2>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-status-online"></div>
+<p class="text-xs font-normal text-status-online">Online</p>
+</div>
+</div>
+</div>
+<div class="flex items-center">
+<button class="flex items-center justify-center rounded-full p-2 text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Chat Area -->
+<div class="flex-1 overflow-y-auto p-4 space-y-6">
+<!-- System Message -->
+<div class="flex justify-center">
+<div class="flex items-center gap-2 rounded-full bg-neutral-light dark:bg-neutral-dark px-3 py-1.5 text-xs text-text-light/70 dark:text-text-dark/70">
+<span class="material-symbols-outlined !text-sm">lock</span>
+<p>Messages are end-to-end encrypted</p>
+</div>
+</div>
+<!-- Date Separator -->
+<div class="flex justify-center">
+<p class="rounded-full bg-neutral-light dark:bg-neutral-dark px-3 py-1.5 text-xs font-medium text-text-light/70 dark:text-text-dark/70">
+                    Today
+                </p>
+</div>
+<!-- Received Message -->
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 h-8 shrink-0" data-alt="Profile picture of Akech Suzan" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsHE8UpB7HV3ZAKjkuS9UgSHKBE-FxTdo_Pj4LOsRKeQVRzGfLFepiLOb-cNQIr8ZANMo6ZSp-CXgYXvXJW12db7Dd_IzSTLSZUH6kid43MM_bDx_x7vbdh5D5ud10Ksxtz8jQES5wcGPIqjT8VClw0yUsgQ42foEp9Xuxvgxnldmoe7tlkKpx2IJugNfOYV3FJsmDRXBBspqGWgHcompwpWTXaJDioFr0E-C5-A2KbI6zzFLcho3GRXliinoH6URb6BbAs1ojL3A");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<div class="flex max-w-[80%] flex-col gap-1 rounded-t-lg rounded-br-lg bg-neutral-light dark:bg-neutral-dark p-3 text-text-light dark:text-text-dark">
+<p class="text-sm font-normal leading-snug">
+                            Hey! I was looking at the notes for P.7 Math. Can you help me with the algebra section?
+                        </p>
+</div>
+<p class="text-xs text-text-light/60 dark:text-text-dark/60">10:45 AM</p>
+</div>
+</div>
+<!-- Sent Message -->
+<div class="flex items-end gap-3 justify-end">
+<div class="flex flex-1 flex-col gap-1 items-end">
+<div class="flex max-w-[80%] flex-col gap-1 rounded-t-lg rounded-bl-lg bg-primary p-3">
+<p class="text-sm font-normal leading-snug text-text-light">
+                            Of course! I just finished that chapter. Which part are you stuck on?
+                        </p>
+</div>
+<div class="flex items-center gap-1">
+<p class="text-xs text-text-light/60 dark:text-text-dark/60">10:46 AM</p>
+<span class="material-symbols-outlined !text-sm text-accent">done_all</span>
+</div>
+</div>
+</div>
+<!-- Received Message -->
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 h-8 shrink-0" data-alt="Profile picture of Akech Suzan" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBehGy9fDezKPbu8G7btINMGz1uwr2tMuX4-azmtu5WACK0gFd--_Cy_f77WV9LyMig5Cu2Rrtw_o5kPJADABWIPQ5oipVUd97s5PqslQuW3yrk89axzJ6mCTBQbrCs6dI0R8lCwvDXiVhYgLKOQ0ZBemUd0Jx6Wdd5zJh4qK8W7wz_M3PFeQvPQt0fXGAAdwDRCPI9DgBk4531NE4GmwSigT1jn195vxaqy0dpXIlUiemPb4Lwzu6jnDlbLAqgIC-mSOe7tC5POhY");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<div class="flex max-w-[80%] flex-col gap-1 rounded-t-lg rounded-br-lg bg-neutral-light dark:bg-neutral-dark p-3 text-text-light dark:text-text-dark">
+<p class="text-sm font-normal leading-snug">
+                            The part about solving for 'x'. I'll send a photo of the problem.
+                        </p>
+</div>
+<p class="text-xs text-text-light/60 dark:text-text-dark/60">10:47 AM</p>
+</div>
+</div>
+<!-- Received Image Message -->
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 h-8 shrink-0" data-alt="Profile picture of Akech Suzan" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC4--ScfYBSuFHtFzZKUGf5-WLFeyIcmb7l6jxKupumMs7Yj1290W1qN6EArDLmYqwSdcDE-Y8S1V1RvwLTH30S5CUl9jdj0fu_DoR2Pn63lexNOog4ZIam6sbBKvhJPjStfeLEs3lD8IGs9JtN5dCWbslIaTAtch_dVhKHB-1GTbUosh7PQTPrGTVYsjfdhvqmitjeIyhQZFVd2ag5hctATb6v0n0xYR20w0bKF3Ojp-XKZjbAhpU3I6NtUCMH5JcJFqAkiWSG5OU");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<div class="max-w-[70%] cursor-pointer overflow-hidden rounded-lg bg-neutral-light dark:bg-neutral-dark p-2">
+<img class="w-full h-auto rounded-md" data-alt="A photo of an algebra problem on a piece of paper." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE9lo49DBhnVYFfS8mhfsjHGhig8UG_FagbkVymZV6hACwXYVMxFc2DtLOorUq__KeMnW5SFh3nFiql6mxgsMjOEuleEi0fIc0E2NMB_sFY520b4Fy9O0gRjyeWaPciFzDeJcPt7kGclXYiNnTNEOFJsK0EDJSasK7wWq2ERoEtQ4hG-oA9dd2OwEWLpZKWXXiB3DndTyslTglSqHUngOuvzZPzPuRYqndkAmnFdXYbXjIZh7sq-Wpvpn3cumuIhqO36Sa84p0MRg"/>
+</div>
+<p class="text-xs text-text-light/60 dark:text-text-dark/60">10:47 AM</p>
+</div>
+</div>
+<!-- Sent Voice Note Message -->
+<div class="flex items-end gap-3 justify-end">
+<div class="flex flex-1 flex-col gap-1 items-end">
+<div class="flex max-w-[80%] items-center gap-3 rounded-t-lg rounded-bl-lg bg-primary p-3">
+<button class="flex items-center justify-center text-text-light">
+<span class="material-symbols-outlined">play_arrow</span>
+</button>
+<div class="w-40 h-1 bg-text-light/30 rounded-full relative">
+<div class="absolute left-0 top-0 h-full w-[70%] bg-text-light rounded-full"></div>
+<div class="absolute top-1/2 -translate-y-1/2 left-[70%] w-3 h-3 bg-text-light rounded-full"></div>
+</div>
+<p class="text-xs font-medium text-text-light">0:23</p>
+</div>
+<div class="flex items-center gap-1">
+<p class="text-xs text-text-light/60 dark:text-text-dark/60">10:49 AM</p>
+<span class="material-symbols-outlined !text-sm text-text-light/60 dark:text-text-dark/60">done_all</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Input Footer Bar -->
+<div class="flex shrink-0 items-center gap-2 border-t border-neutral-light/50 dark:border-neutral-dark/50 bg-background-light dark:bg-background-dark p-3">
+<button class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+<div class="flex flex-1 items-center rounded-full bg-neutral-light dark:bg-neutral-dark px-4">
+<input class="flex-1 border-0 bg-transparent py-2.5 text-sm text-text-light dark:text-text-dark placeholder:text-text-light/60 dark:placeholder:text-text-dark/60 focus:ring-0" placeholder="Type a message..." type="text"/>
+<button class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined">mic</span>
+</button>
+</div>
+<button class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-text-light">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</body></html>

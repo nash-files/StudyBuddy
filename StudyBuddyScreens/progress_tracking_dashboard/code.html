@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html class="light dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Progress Tracking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#39E079", accent: "#D90000", success: "#008a00", "background-light": "#f6f8f7", "background-dark": "#122017", "card-light": "#FFFFFF", "card-dark": "#182030", "text-primary-light": "#111111", "text-primary-dark": "#F0F0F0", "text-secondary-light": "#555555", "text-secondary-dark": "#A0A0A0"}, fontFamily: {display: "Lexend"}, borderRadius: {DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px"}}}};</script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-primary-light dark:text-text-primary-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="Student's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDhGBQIG7lP827RTPc-BA7SSmUfNGEkuQTrH7bjzirD1W5Ja0gD09LQT2bVvt43PpfjzRiHtNqkatymrKvCVzL1W_EfJ-bQrAKWePeiTSdirCJw_i7xcMu7IRqR4dN491KMPMGk2QlNPLmFZmbRC8OMYA5PaDpwpgsDicuXHFhzlpFU_RX2nKEF-3OalV7UMTP_K5o0EFlh0FR4CaT2j2NabTdWN11Z0ctzEkMviAqS5RtM7TVvktz3FwyiEMJbYtfJUGUZ3bctcU");'></div>
+<div class="flex flex-col">
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em]">John Doe</h2>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm">Senior 4</p>
+</div>
+</div>
+<div class="flex items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 w-12 bg-transparent text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+</button>
+</div>
+</div>
+<!-- Segmented Buttons (View Switcher) -->
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-gray-200 dark:bg-background-dark p-1 shadow-inner">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-card-light has-[:checked]:dark:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-text-primary-light has-[:checked]:dark:text-text-primary-dark text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal transition-colors duration-200">
+<span class="truncate">Student</span>
+<input checked="" class="invisible w-0" name="view-switcher" type="radio" value="Student"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-card-light has-[:checked]:dark:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-text-primary-light has-[:checked]:dark:text-text-primary-dark text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal transition-colors duration-200">
+<span class="truncate">Teacher</span>
+<input class="invisible w-0" name="view-switcher" type="radio" value="Teacher"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-card-light has-[:checked]:dark:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-text-primary-light has-[:checked]:dark:text-text-primary-dark text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal transition-colors duration-200">
+<span class="truncate">Parent</span>
+<input class="invisible w-0" name="view-switcher" type="radio" value="Parent"/>
+</label>
+</div>
+</div>
+<!-- Gamification Stats Bar -->
+<div class="flex flex-wrap gap-4 p-4">
+<div class="flex min-w-[120px] flex-1 flex-col gap-2 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">🔥 Day Streak</p>
+<p class="text-text-primary-light dark:text-text-primary-dark tracking-light text-2xl font-bold leading-tight">15</p>
+</div>
+<div class="flex min-w-[120px] flex-1 flex-col gap-2 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">💰 Points</p>
+<p class="text-text-primary-light dark:text-text-primary-dark tracking-light text-2xl font-bold leading-tight">2,500</p>
+</div>
+<div class="flex min-w-[120px] flex-1 flex-col gap-2 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">Progress</p>
+<p class="text-text-primary-light dark:text-text-primary-dark tracking-light text-2xl font-bold leading-tight">75%</p>
+</div>
+</div>
+<!-- Insight Card (AI-driven) -->
+<div class="p-4 pt-0 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl bg-card-light dark:bg-card-dark shadow-sm overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-[21/9] bg-cover" data-alt="An abstract graphic representing biology concepts like DNA strands" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAKLVejFmbSIwep5UFQmxPhOhazUXoJXJFyuPkMguE_Th09tJnBqbXmfFysgAjgrUHL7QPkubdqZ7unfGKP3j-eXh8G4EVpBvjpk2-Ojwk48ydCYc-YbBlDzV6l-vCNRLv36eiWUZl3znTfCmXHFvvt53su2RXqj0ppamsEa4CJV-U9p2aggewWKVEZdKwYLoCQVcb54dvxxEppLIHHofWugguvZ-DAjiVngeZloxn1C0jDXNLkjbz-K-9vuAn_FULg0M4HH2cnYcs");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4">
+<p class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em]">You're excelling in Biology!</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base font-normal leading-normal">Great work on cellular division. Try focusing on Photosynthesis next to build on your momentum.</p>
+<div class="flex items-center justify-between mt-2">
+<p class="text-sm font-medium text-purple-500">✨ AI Insight</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-black text-sm font-bold leading-normal tracking-wide">
+<span class="truncate">Start Topic</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section Header - Badges -->
+<h3 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Badges &amp; Achievements</h3>
+<!-- Badges Grid -->
+<div class="grid grid-cols-3 gap-4 px-4">
+<div class="flex flex-col items-center gap-2 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm text-center">
+<img alt="Math Whiz badge" class="h-16 w-16" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIfuYBbWPZa3LZQ8zgRaXrUuA-RNfRyTqDryPiasr6XqbAi-DYx7gitfbMR0j3gHnWCrvIYCupxxxqHN7uO66hdFtg1T_L9QLgMp8Un5zA86JvT7b9YPo7_dbjOPGbOfayFPlhihioXNi3vP-28lY869vFKZAa3ZN_VCttuw2q9FNAVfPJS9bA8x8R1tYg4rxMv1NKg7D1E8LxBYlz9XWqbSl4aGbWhtpvNhFZImjE4Ei1VsixqMRAd6uic7E3V6CKRLAONq2CFLI"/>
+<p class="text-xs font-medium text-text-primary-light dark:text-text-primary-dark">Math Whiz</p>
+</div>
+<div class="flex flex-col items-center gap-2 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm text-center">
+<img alt="Consistent Learner badge" class="h-16 w-16" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRjoiwBNTLtieE4h5CZZgk2G58JWhWPgt8kUibcMU3EnauwhfXvrlxLUqmxxNv4f_Osb_SaeLktOGDQ4cvuhHiLrzJL1gQxNIb7w3bdY8mWb9PR9heigSoSPJIqwjtAdtW53LNWH28m8GCrkp20IuT0blMN3CoAehiLvjD_bHQCJBau5eE2X45PCJnpNXj_TxWcFBnfucCsWCb7ltx0xYNr9yEShvqtuJ91OsTxWmdPhykZqzTzXUjoqHO4QkMyB0qaSSU76A9vuA"/>
+<p class="text-xs font-medium text-text-primary-light dark:text-text-primary-dark">Consistent Learner</p>
+</div>
+<div class="flex flex-col items-center gap-2 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm text-center">
+<img alt="Collaboration Star badge" class="h-16 w-16" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBB4KAXmTJLOZfP6hjWCUe_Z1OJMWT85FiQ6_1eriKJngjqX_tN34Qz3XiCCDJSXsrg-BxwmIm5zPY3yICHe29k2-qwfWItvRig1pdD6g5XjMCh1rX71kOpOJ8fZ0ttlI8fq7mLnTe3E7VDYxmUrcxHc281--424oM37m02oc5OtIv1B61pEyjCpwHw0B6ezmfBvYucNniRh877_xTT5xNJyJvG76LZShDfvekvQ4S27X6T4-l8luF24dRl0YelbcWvqTw3KWawTvE"/>
+<p class="text-xs font-medium text-text-primary-light dark:text-text-primary-dark">Collaboration Star</p>
+</div>
+<div class="flex flex-col items-center gap-2 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm text-center opacity-50">
+<img alt="Locked Science Explorer badge" class="h-16 w-16 grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqz8lyeE3EITEKB0DDlxh-9JrB6ljcwlZwKTcmgELFVXdrePVCKJzjUq5wuDnYSZugl8fMSJZoWY--3sZt7oRFAvMp-CDjABTJQVaM4dXn4Dd8feYQfWVhs2kzlPlN6L45n5t771uU5pBftY4Y9DP2wVMJ47pQsi1fung4GsxpykMhwY0wIzy91TcHy4ChXQ9gZqkwX41aCpNpoq61_wj-vnTUgNGNjbvmExJghu_s4NW1n8SshrX_Hc6-0SV_B6dx_lBjyKM4bnU"/>
+<p class="text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">Science Explorer</p>
+</div>
+<div class="flex flex-col items-center gap-2 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm text-center opacity-50">
+<img alt="Locked Perfect Score badge" class="h-16 w-16 grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5sVfu4cL-9_MbS8UpQZNDEb6rRkSpFsyi3mJhAEVhDk-xAGAWHyWQHDIBqZeaS0VcTFzatouiPtQb-2OMXf6rYtqkUWijwtpR7VEQnLGiqLUTnCTznEqiFiq-lb8iinznY7uVUU2GR2pmYW4duDSY-BwsOC2RWk8y1uU_ocXsgxiXwcbeKnGC_1CfUN_F27HLp4pIoCPxpRLhmP-K6lwi-jn6ttJzfhKOcvL6Gp6Uejg-MAVjQWQV93zhtLELLyh3-JSxkRKtTGc"/>
+<p class="text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">Perfect Score</p>
+</div>
+<div class="flex flex-col items-center gap-2 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm text-center opacity-50">
+<img alt="Locked Quick Learner badge" class="h-16 w-16 grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjG2IytTtcqnotynW80IssmrquMBqNiUFxikpx6FS0zokT_K23btJTooFCQG3quABOJEaGYgdmfiH2_cCwirJsjpVs_J6T_1SZrg1N9tyGq1S8cN3k21Bkct82LhLMBDm06hYQoHOhpK4I-Yx0pKv272MSt0gKmJlb5BnqLHNZZYS4X7snz_jfz8ATKXQY65LRixQQYnBoP2TD3BOUbSQUUfHzzWy_i7DwHJcFTqXTApkx-TXQFje-VVPitPblQs1KYtgvqPh64pg"/>
+<p class="text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">Quick Learner</p>
+</div>
+</div>
+<!-- Section Header - Mock Exam -->
+<h3 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-6">Mock Exams</h3>
+<!-- Mock Exam Card -->
+<div class="px-4 pb-24">
+<div class="rounded-xl bg-card-light dark:bg-card-dark p-4 flex items-center gap-4 shadow-sm">
+<div class="relative flex size-16 items-center justify-center">
+<svg class="absolute inset-0 size-full -rotate-90" viewbox="0 0 36 36">
+<circle class="stroke-current text-gray-200 dark:text-gray-700" cx="18" cy="18" fill="none" r="16" stroke-width="3"></circle>
+<circle class="stroke-current text-accent" cx="18" cy="18" fill="none" r="16" stroke-dasharray="100" stroke-dashoffset="35" stroke-linecap="round" stroke-width="3"></circle>
+</svg>
+<span class="text-lg font-bold text-accent">65%</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-text-primary-light dark:text-text-primary-dark">Recent Mock Exam</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Biology Paper 1 - Taken yesterday</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-black text-sm font-bold leading-normal">
+<span class="truncate">Review</span>
+</button>
+</div>
+</div>
+<!-- Floating Action Button -->
+<div class="fixed bottom-6 right-6">
+<button class="flex h-14 w-14 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-black shadow-lg">
+<span class="material-symbols-outlined text-3xl">edit</span>
+</button>
+</div>
+</div>
+</body></html>
